@@ -4,7 +4,7 @@
 
 <p align="center"><img src="assets/banner.png" width="100%" alt="Project Docs Template बैनर"></p>
 
-[![टेम्पलेट](https://img.shields.io/badge/template-agent--ready_project_docs-2f6f5e)](https://github.com/ellmos-ai/project-docs-template)
+[![टेम्पलेट](https://img.shields.io/badge/template-agent--ready_project_docs-2f6f5e)](https://github.com/open201miles/project-docs-template)
 [![संस्करण](https://img.shields.io/badge/version-0.1.2-blue.svg)](./pyproject.toml)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](./pyproject.toml)
 [![प्लैटफ़ॉर्म](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](./RELEASE_GATE.md)
@@ -19,7 +19,7 @@
 [![इकोसिस्टम: ellmos-ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
 [![समेकित संगठन: open-bricks](https://img.shields.io/badge/Umbrella-open--bricks-blueviolet.svg)](https://github.com/open-bricks)
 [![LLM के लिए तैयार: llms.txt](https://img.shields.io/badge/LLM--Ready-llms.txt-orange.svg)](./llms.txt)
-[![CI](https://github.com/ellmos-ai/project-docs-template/actions/workflows/ci.yml/badge.svg)](https://github.com/ellmos-ai/project-docs-template/actions/workflows/ci.yml)
+[![CI](https://github.com/open201miles/project-docs-template/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/project-docs-template/actions/workflows/ci.yml)
 [![भाषा: Deutsch](https://img.shields.io/badge/Language-Deutsch-blue.svg)](./README_de.md)
 [![लाइसेंस: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
 [![अंतिम जाँच](https://img.shields.io/badge/last%20checked-2026--10--30-informational.svg)](./MARKETING-LOG.txt)
@@ -283,7 +283,7 @@ sequenceDiagram
 रिपॉज़िटरी क्लोन करें और कुछ ही सेकंड में एजेंट-अनुकूल वर्कस्पेस तैयार करें:
 
 ```bash
-git clone https://github.com/ellmos-ai/project-docs-template.git
+git clone https://github.com/open201miles/project-docs-template.git
 cd project-docs-template
 
 # Inspect scaffold generation without writing changes (dry-run)
@@ -455,20 +455,20 @@ python -m unittest discover -s tests -v
 
 | रिपॉज़िटरी | उद्देश्य | मुख्य इंटरफ़ेस |
 |:---|:---|:---|
-| [`policy-registry`](https://github.com/ellmos-ai/policy-registry) | हस्ताक्षरित डेलीगेशन सहित मशीन-पठनीय नीति रजिस्ट्री | CLI / API / MCP |
+| [`policy-registry`](https://github.com/open201miles/policy-registry) | हस्ताक्षरित डेलीगेशन सहित मशीन-पठनीय नीति रजिस्ट्री | CLI / API / MCP |
 | [`DevCenter`](https://github.com/dev-bricks/DevCenter) | लोकल-फर्स्ट Python IDE और डेवलपर टूलकिट | GUI / PySide6 |
 | [`CodeBox`](https://github.com/dev-bricks/CodeBox) | डेस्कटॉप कोड एडिटर और IDE | GUI / PySide6 |
 | [`companion-for-agy`](https://github.com/ellmos-ai/companion-for-agy) | Antigravity AI एजेंटों के लिए एक्सटेंशन और साथी टूलों का सूट | CLI / Node.js |
 | [`safe-start-for-codex`](https://github.com/dev-bricks/safe-start-for-codex) | रक्षात्मक बूटस्ट्रैपिंग और वातावरण सत्यापन | CLI / Python |
 | [`automizer-for-claude-desktop`](https://github.com/dev-bricks/automizer-for-claude-desktop) | Claude Desktop के लिए ब्रिज और ऑटोमेशन टूलकिट | CLI / Python |
-| [`system-gap-master`](https://github.com/ellmos-ai/system-gap-master) | सिस्टम के बीच सिंक और अंतर का विश्लेषण | CLI / Python |
-| [`lock-master`](https://github.com/ellmos-ai/lock-master) | फ़ाइल और संसाधन समवर्ती लॉक मैनेजर | CLI / Python |
-| [`ticket-master`](https://github.com/ellmos-ai/ticket-master) | लोकल-फर्स्ट समस्या और टिकट ऑर्केस्ट्रेटर | CLI / Python |
-| [`clutch`](https://github.com/ellmos-ai/clutch) | प्रदाता-निरपेक्ष LLM राउटर और मॉडल ऑर्केस्ट्रेशन इंजन | CLI / Python |
-| [`memoryhooker`](https://github.com/ellmos-ai/memoryhooker) | सत्र स्मृति निकालने और हुक इंजेक्शन का टूल | CLI / Python |
-| [`workflowhooker`](https://github.com/ellmos-ai/workflowhooker) | वर्कफ़्लो ऑटोमेशन के जीवनचक्र ट्रिगर | CLI / Python |
-| [`ellmos-controlcenter-mcp`](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | सिस्टम निरीक्षण और स्किल खोज के लिए MCP सर्वर | MCP |
-| [`ellmos-filecommander-mcp`](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | सुरक्षित लोकल फ़ाइल संचालन के लिए MCP सर्वर | MCP |
+| [`system-gap-master`](https://github.com/open201miles/system-gap-master) | सिस्टम के बीच सिंक और अंतर का विश्लेषण | CLI / Python |
+| [`lock-master`](https://github.com/open201miles/lock-master) | फ़ाइल और संसाधन समवर्ती लॉक मैनेजर | CLI / Python |
+| [`ticket-master`](https://github.com/open201miles/ticket-master) | लोकल-फर्स्ट समस्या और टिकट ऑर्केस्ट्रेटर | CLI / Python |
+| [`clutch`](https://github.com/open201miles/clutch) | प्रदाता-निरपेक्ष LLM राउटर और मॉडल ऑर्केस्ट्रेशन इंजन | CLI / Python |
+| [`memoryhooker`](https://github.com/open201miles/memoryhooker) | सत्र स्मृति निकालने और हुक इंजेक्शन का टूल | CLI / Python |
+| [`workflowhooker`](https://github.com/open201miles/workflowhooker) | वर्कफ़्लो ऑटोमेशन के जीवनचक्र ट्रिगर | CLI / Python |
+| [`ellmos-controlcenter-mcp`](https://github.com/open201miles/controlcenter-mcp) | सिस्टम निरीक्षण और स्किल खोज के लिए MCP सर्वर | MCP |
+| [`ellmos-filecommander-mcp`](https://github.com/open201miles/filecommander-mcp) | सुरक्षित लोकल फ़ाइल संचालन के लिए MCP सर्वर | MCP |
 | [`open-bricks`](https://github.com/open-bricks) | डेवलपर और AI टूलों का समेकित संगठन | पोर्टल |
 
 <!-- BEGIN GENERATED ELLMOS BUNDLE DISCOVERY -->

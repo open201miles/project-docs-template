@@ -4,7 +4,7 @@
 
 <p align="center"><img src="assets/banner.png" width="100%" alt="Project Docs Template バナー"></p>
 
-[![テンプレート](https://img.shields.io/badge/template-agent--ready_project_docs-2f6f5e)](https://github.com/ellmos-ai/project-docs-template)
+[![テンプレート](https://img.shields.io/badge/template-agent--ready_project_docs-2f6f5e)](https://github.com/open201miles/project-docs-template)
 [![バージョン](https://img.shields.io/badge/version-0.1.2-blue.svg)](./pyproject.toml)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](./pyproject.toml)
 [![プラットフォーム](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](./RELEASE_GATE.md)
@@ -19,7 +19,7 @@
 [![エコシステム：ellmos-ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
 [![統括組織：open-bricks](https://img.shields.io/badge/Umbrella-open--bricks-blueviolet.svg)](https://github.com/open-bricks)
 [![LLM対応：llms.txt](https://img.shields.io/badge/LLM--Ready-llms.txt-orange.svg)](./llms.txt)
-[![CI](https://github.com/ellmos-ai/project-docs-template/actions/workflows/ci.yml/badge.svg)](https://github.com/ellmos-ai/project-docs-template/actions/workflows/ci.yml)
+[![CI](https://github.com/open201miles/project-docs-template/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/project-docs-template/actions/workflows/ci.yml)
 [![言語：Deutsch](https://img.shields.io/badge/Language-Deutsch-blue.svg)](./README_de.md)
 [![ライセンス：MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
 [![最終確認日](https://img.shields.io/badge/last%20checked-2026--10--30-informational.svg)](./MARKETING-LOG.txt)
@@ -283,7 +283,7 @@ sequenceDiagram
 リポジトリをクローンして、エージェント対応のワークスペースを数秒で作成できます：
 
 ```bash
-git clone https://github.com/ellmos-ai/project-docs-template.git
+git clone https://github.com/open201miles/project-docs-template.git
 cd project-docs-template
 
 # Inspect scaffold generation without writing changes (dry-run)
@@ -455,20 +455,20 @@ python -m unittest discover -s tests -v
 
 | リポジトリ | 目的 | 主なインターフェース |
 |:---|:---|:---|
-| [`policy-registry`](https://github.com/ellmos-ai/policy-registry) | 署名済み委任を扱う機械可読なポリシーレジストリ | CLI / API / MCP |
+| [`policy-registry`](https://github.com/open201miles/policy-registry) | 署名済み委任を扱う機械可読なポリシーレジストリ | CLI / API / MCP |
 | [`DevCenter`](https://github.com/dev-bricks/DevCenter) | ローカル優先のPython IDEと開発者向けツールキット | GUI / PySide6 |
 | [`CodeBox`](https://github.com/dev-bricks/CodeBox) | デスクトップ向けコードエディター兼IDE | GUI / PySide6 |
 | [`companion-for-agy`](https://github.com/ellmos-ai/companion-for-agy) | Antigravity AIエージェント向け拡張機能とコンパニオンツール一式 | CLI / Node.js |
 | [`safe-start-for-codex`](https://github.com/dev-bricks/safe-start-for-codex) | 防御的な初期設定と環境検証ツール | CLI / Python |
 | [`automizer-for-claude-desktop`](https://github.com/dev-bricks/automizer-for-claude-desktop) | Claude Desktop用の連携・自動化ツールキット | CLI / Python |
-| [`system-gap-master`](https://github.com/ellmos-ai/system-gap-master) | システム間の同期と差異分析 | CLI / Python |
-| [`lock-master`](https://github.com/ellmos-ai/lock-master) | ファイルとリソースの同時利用を管理するロックマネージャー | CLI / Python |
-| [`ticket-master`](https://github.com/ellmos-ai/ticket-master) | ローカル優先の課題・チケット管理オーケストレーター | CLI / Python |
-| [`clutch`](https://github.com/ellmos-ai/clutch) | プロバイダーに依存しないLLMルーターおよびモデルオーケストレーションエンジン | CLI / Python |
-| [`memoryhooker`](https://github.com/ellmos-ai/memoryhooker) | セッションメモリーの抽出とフックの注入 | CLI / Python |
-| [`workflowhooker`](https://github.com/ellmos-ai/workflowhooker) | ワークフロー自動化のライフサイクルトリガー | CLI / Python |
-| [`ellmos-controlcenter-mcp`](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | システム検査とスキル検索のためのMCPサーバー | MCP |
-| [`ellmos-filecommander-mcp`](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | ローカルファイル操作を安全に行うMCPサーバー | MCP |
+| [`system-gap-master`](https://github.com/open201miles/system-gap-master) | システム間の同期と差異分析 | CLI / Python |
+| [`lock-master`](https://github.com/open201miles/lock-master) | ファイルとリソースの同時利用を管理するロックマネージャー | CLI / Python |
+| [`ticket-master`](https://github.com/open201miles/ticket-master) | ローカル優先の課題・チケット管理オーケストレーター | CLI / Python |
+| [`clutch`](https://github.com/open201miles/clutch) | プロバイダーに依存しないLLMルーターおよびモデルオーケストレーションエンジン | CLI / Python |
+| [`memoryhooker`](https://github.com/open201miles/memoryhooker) | セッションメモリーの抽出とフックの注入 | CLI / Python |
+| [`workflowhooker`](https://github.com/open201miles/workflowhooker) | ワークフロー自動化のライフサイクルトリガー | CLI / Python |
+| [`ellmos-controlcenter-mcp`](https://github.com/open201miles/controlcenter-mcp) | システム検査とスキル検索のためのMCPサーバー | MCP |
+| [`ellmos-filecommander-mcp`](https://github.com/open201miles/filecommander-mcp) | ローカルファイル操作を安全に行うMCPサーバー | MCP |
 | [`open-bricks`](https://github.com/open-bricks) | 開発者向け・AI向けツールを統括する組織 | ポータル |
 
 <!-- BEGIN GENERATED ELLMOS BUNDLE DISCOVERY -->

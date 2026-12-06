@@ -83,7 +83,7 @@ class MetadataAndManifestTests(unittest.TestCase):
         stamp = re.match(r"## Last-checked: (\d{4})-(\d{2})-(\d{2})\n", content)
         self.assertIsNotNone(stamp, "llms.txt must carry an ISO Last-checked date")
         date(int(stamp.group(1)), int(stamp.group(2)), int(stamp.group(3)))
-        self.assertIn("https://github.com/ellmos-ai/project-docs-template", content)
+        self.assertIn("https://github.com/open201miles/project-docs-template", content)
         self.assertIn("## Search Phrases", content)
         self.assertIn("## Disambiguation", content)
         self.assertIn("Primary audience:", content)
@@ -675,7 +675,7 @@ class MetadataAndManifestTests(unittest.TestCase):
         """Verify Contributing URL in pyproject.toml."""
         content = self.pyproject_path.read_text(encoding="utf-8")
         self.assertIn(
-            'Contributing = "https://github.com/ellmos-ai/project-docs-template/blob/main/CONTRIBUTING.md"',
+            'Contributing = "https://github.com/open201miles/project-docs-template/blob/main/CONTRIBUTING.md"',
             content,
         )
         self.assertIn("--basetemp=.pytest_temp", content)

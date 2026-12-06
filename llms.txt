@@ -1,12 +1,12 @@
 ## Last-checked: 2026-11-21
 
-# ellmos-ai/project-docs-template
+# open201miles/project-docs-template
 
 Agent-ready project documentation template with START/STATE/TODO/DONE,
 workflows, lightweight tooling, and LLM-friendly project memory.
 
 Canonical repository:
-https://github.com/ellmos-ai/project-docs-template
+https://github.com/open201miles/project-docs-template
 
 Primary audience:
 - Maintainers who want predictable LLM-agent handoff files in a repo root.

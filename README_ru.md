@@ -4,7 +4,7 @@
 
 <p align="center"><img src="assets/banner.png" width="100%" alt="Баннер Project Docs Template"></p>
 
-[![Шаблон](https://img.shields.io/badge/template-agent--ready_project_docs-2f6f5e)](https://github.com/ellmos-ai/project-docs-template)
+[![Шаблон](https://img.shields.io/badge/template-agent--ready_project_docs-2f6f5e)](https://github.com/open201miles/project-docs-template)
 [![Версия](https://img.shields.io/badge/version-0.1.2-blue.svg)](./pyproject.toml)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](./pyproject.toml)
 [![Платформы](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](./RELEASE_GATE.md)
@@ -19,7 +19,7 @@
 [![Экосистема: ellmos-ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
 [![Объединяющая организация: open-bricks](https://img.shields.io/badge/Umbrella-open--bricks-blueviolet.svg)](https://github.com/open-bricks)
 [![Готово для LLM: llms.txt](https://img.shields.io/badge/LLM--Ready-llms.txt-orange.svg)](./llms.txt)
-[![CI](https://github.com/ellmos-ai/project-docs-template/actions/workflows/ci.yml/badge.svg)](https://github.com/ellmos-ai/project-docs-template/actions/workflows/ci.yml)
+[![CI](https://github.com/open201miles/project-docs-template/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/project-docs-template/actions/workflows/ci.yml)
 [![Язык: Deutsch](https://img.shields.io/badge/Language-Deutsch-blue.svg)](./README_de.md)
 [![Лицензия: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
 [![Последняя проверка](https://img.shields.io/badge/last%20checked-2026--10--30-informational.svg)](./MARKETING-LOG.txt)
@@ -283,7 +283,7 @@ sequenceDiagram
 Клонируйте репозиторий и за несколько секунд создайте рабочее пространство, подготовленное для агентов:
 
 ```bash
-git clone https://github.com/ellmos-ai/project-docs-template.git
+git clone https://github.com/open201miles/project-docs-template.git
 cd project-docs-template
 
 # Inspect scaffold generation without writing changes (dry-run)
@@ -455,20 +455,20 @@ python -m unittest discover -s tests -v
 
 | Репозиторий | Назначение | Основной интерфейс |
 |:---|:---|:---|
-| [`policy-registry`](https://github.com/ellmos-ai/policy-registry) | Машиночитаемый реестр политик с подписанными делегированиями | CLI / API / MCP |
+| [`policy-registry`](https://github.com/open201miles/policy-registry) | Машиночитаемый реестр политик с подписанными делегированиями | CLI / API / MCP |
 | [`DevCenter`](https://github.com/dev-bricks/DevCenter) | Локальная среда разработки на Python и набор инструментов разработчика | GUI / PySide6 |
 | [`CodeBox`](https://github.com/dev-bricks/CodeBox) | Настольный редактор кода и IDE | GUI / PySide6 |
 | [`companion-for-agy`](https://github.com/ellmos-ai/companion-for-agy) | Расширение и набор сопутствующих инструментов для ИИ-агентов Antigravity | CLI / Node.js |
 | [`safe-start-for-codex`](https://github.com/dev-bricks/safe-start-for-codex) | Защитная начальная настройка и проверка окружения | CLI / Python |
 | [`automizer-for-claude-desktop`](https://github.com/dev-bricks/automizer-for-claude-desktop) | Инструментарий интеграции и автоматизации для Claude Desktop | CLI / Python |
-| [`system-gap-master`](https://github.com/ellmos-ai/system-gap-master) | Межсистемная синхронизация и анализ расхождений | CLI / Python |
-| [`lock-master`](https://github.com/ellmos-ai/lock-master) | Управление блокировками файлов и общих ресурсов | CLI / Python |
-| [`ticket-master`](https://github.com/ellmos-ai/ticket-master) | Локальный оркестратор задач и заявок | CLI / Python |
-| [`clutch`](https://github.com/ellmos-ai/clutch) | Маршрутизатор LLM, независимый от поставщика, и движок оркестрации моделей | CLI / Python |
-| [`memoryhooker`](https://github.com/ellmos-ai/memoryhooker) | Извлечение памяти сессий и внедрение хуков | CLI / Python |
-| [`workflowhooker`](https://github.com/ellmos-ai/workflowhooker) | Триггеры жизненного цикла автоматизированных процессов | CLI / Python |
-| [`ellmos-controlcenter-mcp`](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | MCP-сервер для анализа системы и поиска навыков | MCP |
-| [`ellmos-filecommander-mcp`](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | MCP-сервер для безопасной работы с локальными файлами | MCP |
+| [`system-gap-master`](https://github.com/open201miles/system-gap-master) | Межсистемная синхронизация и анализ расхождений | CLI / Python |
+| [`lock-master`](https://github.com/open201miles/lock-master) | Управление блокировками файлов и общих ресурсов | CLI / Python |
+| [`ticket-master`](https://github.com/open201miles/ticket-master) | Локальный оркестратор задач и заявок | CLI / Python |
+| [`clutch`](https://github.com/open201miles/clutch) | Маршрутизатор LLM, независимый от поставщика, и движок оркестрации моделей | CLI / Python |
+| [`memoryhooker`](https://github.com/open201miles/memoryhooker) | Извлечение памяти сессий и внедрение хуков | CLI / Python |
+| [`workflowhooker`](https://github.com/open201miles/workflowhooker) | Триггеры жизненного цикла автоматизированных процессов | CLI / Python |
+| [`ellmos-controlcenter-mcp`](https://github.com/open201miles/controlcenter-mcp) | MCP-сервер для анализа системы и поиска навыков | MCP |
+| [`ellmos-filecommander-mcp`](https://github.com/open201miles/filecommander-mcp) | MCP-сервер для безопасной работы с локальными файлами | MCP |
 | [`open-bricks`](https://github.com/open-bricks) | Зонтичная организация инструментов для разработчиков и ИИ | Портал |
 
 <!-- BEGIN GENERATED ELLMOS BUNDLE DISCOVERY -->

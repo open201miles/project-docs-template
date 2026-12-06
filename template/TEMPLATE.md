@@ -36,7 +36,7 @@ sie konkurrieren nicht.
 
 ### Variante A: Einzelne Dateien übernehmen
 ```bash
-git clone https://github.com/ellmos-ai/project-docs-template.git
+git clone https://github.com/open201miles/project-docs-template.git
 # Bewusst nur eine benötigte Datei übernehmen und ihre Platzhalter bearbeiten:
 cp project-docs-template/template/DECISIONS.md /path/to/project/
 ```

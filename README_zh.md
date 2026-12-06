@@ -4,7 +4,7 @@
 
 <p align="center"><img src="assets/banner.png" width="100%" alt="Project Docs Template 横幅"></p>
 
-[![模板](https://img.shields.io/badge/template-agent--ready_project_docs-2f6f5e)](https://github.com/ellmos-ai/project-docs-template)
+[![模板](https://img.shields.io/badge/template-agent--ready_project_docs-2f6f5e)](https://github.com/open201miles/project-docs-template)
 [![版本](https://img.shields.io/badge/version-0.1.2-blue.svg)](./pyproject.toml)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](./pyproject.toml)
 [![平台](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](./RELEASE_GATE.md)
@@ -19,7 +19,7 @@
 [![生态系统：ellmos-ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
 [![统筹组织：open-bricks](https://img.shields.io/badge/Umbrella-open--bricks-blueviolet.svg)](https://github.com/open-bricks)
 [![适用于LLM：llms.txt](https://img.shields.io/badge/LLM--Ready-llms.txt-orange.svg)](./llms.txt)
-[![CI](https://github.com/ellmos-ai/project-docs-template/actions/workflows/ci.yml/badge.svg)](https://github.com/ellmos-ai/project-docs-template/actions/workflows/ci.yml)
+[![CI](https://github.com/open201miles/project-docs-template/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/project-docs-template/actions/workflows/ci.yml)
 [![语言：Deutsch](https://img.shields.io/badge/Language-Deutsch-blue.svg)](./README_de.md)
 [![许可证：MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
 [![最后检查日期](https://img.shields.io/badge/last%20checked-2026--10--30-informational.svg)](./MARKETING-LOG.txt)
@@ -283,7 +283,7 @@ sequenceDiagram
 克隆仓库，即可在几秒内创建适用于智能体的工作区：
 
 ```bash
-git clone https://github.com/ellmos-ai/project-docs-template.git
+git clone https://github.com/open201miles/project-docs-template.git
 cd project-docs-template
 
 # Inspect scaffold generation without writing changes (dry-run)
@@ -455,20 +455,20 @@ python -m unittest discover -s tests -v
 
 | 仓库 | 用途 | 主要接口 |
 |:---|:---|:---|
-| [`policy-registry`](https://github.com/ellmos-ai/policy-registry) | 带签名委托的机器可读策略注册表 | CLI / API / MCP |
+| [`policy-registry`](https://github.com/open201miles/policy-registry) | 带签名委托的机器可读策略注册表 | CLI / API / MCP |
 | [`DevCenter`](https://github.com/dev-bricks/DevCenter) | 本地优先的Python IDE和开发者工具集 | GUI / PySide6 |
 | [`CodeBox`](https://github.com/dev-bricks/CodeBox) | 桌面代码编辑器和IDE | GUI / PySide6 |
 | [`companion-for-agy`](https://github.com/ellmos-ai/companion-for-agy) | 面向Antigravity AI智能体的扩展与配套工具套件 | CLI / Node.js |
 | [`safe-start-for-codex`](https://github.com/dev-bricks/safe-start-for-codex) | 防护性启动配置和环境验证工具 | CLI / Python |
 | [`automizer-for-claude-desktop`](https://github.com/dev-bricks/automizer-for-claude-desktop) | Claude Desktop桥接与自动化工具包 | CLI / Python |
-| [`system-gap-master`](https://github.com/ellmos-ai/system-gap-master) | 跨系统同步与差异分析 | CLI / Python |
-| [`lock-master`](https://github.com/ellmos-ai/lock-master) | 文件和资源并发锁管理器 | CLI / Python |
-| [`ticket-master`](https://github.com/ellmos-ai/ticket-master) | 本地优先的问题与工单编排器 | CLI / Python |
-| [`clutch`](https://github.com/ellmos-ai/clutch) | 提供商中立的LLM路由器和模型编排引擎 | CLI / Python |
-| [`memoryhooker`](https://github.com/ellmos-ai/memoryhooker) | 会话记忆提取与钩子注入器 | CLI / Python |
-| [`workflowhooker`](https://github.com/ellmos-ai/workflowhooker) | 工作流自动化生命周期触发器 | CLI / Python |
-| [`ellmos-controlcenter-mcp`](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | 用于系统检查和技能发现的MCP服务器 | MCP |
-| [`ellmos-filecommander-mcp`](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | 用于安全本地文件操作的MCP服务器 | MCP |
+| [`system-gap-master`](https://github.com/open201miles/system-gap-master) | 跨系统同步与差异分析 | CLI / Python |
+| [`lock-master`](https://github.com/open201miles/lock-master) | 文件和资源并发锁管理器 | CLI / Python |
+| [`ticket-master`](https://github.com/open201miles/ticket-master) | 本地优先的问题与工单编排器 | CLI / Python |
+| [`clutch`](https://github.com/open201miles/clutch) | 提供商中立的LLM路由器和模型编排引擎 | CLI / Python |
+| [`memoryhooker`](https://github.com/open201miles/memoryhooker) | 会话记忆提取与钩子注入器 | CLI / Python |
+| [`workflowhooker`](https://github.com/open201miles/workflowhooker) | 工作流自动化生命周期触发器 | CLI / Python |
+| [`ellmos-controlcenter-mcp`](https://github.com/open201miles/controlcenter-mcp) | 用于系统检查和技能发现的MCP服务器 | MCP |
+| [`ellmos-filecommander-mcp`](https://github.com/open201miles/filecommander-mcp) | 用于安全本地文件操作的MCP服务器 | MCP |
 | [`open-bricks`](https://github.com/open-bricks) | 面向开发者和AI工具的统筹组织 | 门户 |
 
 <!-- BEGIN GENERATED ELLMOS BUNDLE DISCOVERY -->

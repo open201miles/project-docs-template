@@ -1,6 +1,6 @@
 # Third-Party Licenses & Software Bill of Materials (SBOM)
 
-> **Project:** `ellmos-ai/project-docs-template`
+> **Project:** `open201miles/project-docs-template`
 > **Audit Date:** 2026-10-30
 > **Repository License:** [MIT License](LICENSE)
 > **Attribution:** [NOTICE](NOTICE)

@@ -4,7 +4,7 @@
 
 <p align="center"><img src="assets/banner.png" width="100%" alt="Banner do Project Docs Template"></p>
 
-[![Modelo](https://img.shields.io/badge/template-agent--ready_project_docs-2f6f5e)](https://github.com/ellmos-ai/project-docs-template)
+[![Modelo](https://img.shields.io/badge/template-agent--ready_project_docs-2f6f5e)](https://github.com/open201miles/project-docs-template)
 [![Versão](https://img.shields.io/badge/version-0.1.2-blue.svg)](./pyproject.toml)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](./pyproject.toml)
 [![Plataforma](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](./RELEASE_GATE.md)
@@ -19,7 +19,7 @@
 [![Ecossistema: ellmos-ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
 [![Organização guarda-chuva: open-bricks](https://img.shields.io/badge/Umbrella-open--bricks-blueviolet.svg)](https://github.com/open-bricks)
 [![Pronto para LLM: llms.txt](https://img.shields.io/badge/LLM--Ready-llms.txt-orange.svg)](./llms.txt)
-[![CI](https://github.com/ellmos-ai/project-docs-template/actions/workflows/ci.yml/badge.svg)](https://github.com/ellmos-ai/project-docs-template/actions/workflows/ci.yml)
+[![CI](https://github.com/open201miles/project-docs-template/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/project-docs-template/actions/workflows/ci.yml)
 [![Idioma: Deutsch](https://img.shields.io/badge/Language-Deutsch-blue.svg)](./README_de.md)
 [![Licença: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
 [![Última verificação](https://img.shields.io/badge/last%20checked-2026--10--30-informational.svg)](./MARKETING-LOG.txt)
@@ -283,7 +283,7 @@ Os arquivos reais do modelo estão no diretório [`template/`](./template/).
 Clone o repositório e crie em segundos uma estrutura inicial de espaço de trabalho pronta para agentes:
 
 ```bash
-git clone https://github.com/ellmos-ai/project-docs-template.git
+git clone https://github.com/open201miles/project-docs-template.git
 cd project-docs-template
 
 # Inspect scaffold generation without writing changes (dry-run)
@@ -455,20 +455,20 @@ As licenças declaradas das dependências de execução e desenvolvimento, junto
 
 | Repositório | Finalidade | Interface principal |
 |:---|:---|:---|
-| [`policy-registry`](https://github.com/ellmos-ai/policy-registry) | Registro de políticas legível por máquina com delegações assinadas | CLI / API / MCP |
+| [`policy-registry`](https://github.com/open201miles/policy-registry) | Registro de políticas legível por máquina com delegações assinadas | CLI / API / MCP |
 | [`DevCenter`](https://github.com/dev-bricks/DevCenter) | IDE Python e kit de ferramentas para desenvolvedores com prioridade local | GUI / PySide6 |
 | [`CodeBox`](https://github.com/dev-bricks/CodeBox) | Editor de código e IDE para desktop | GUI / PySide6 |
 | [`companion-for-agy`](https://github.com/ellmos-ai/companion-for-agy) | Conjunto de extensões e ferramentas complementares para agentes Antigravity AI | CLI / Node.js |
 | [`safe-start-for-codex`](https://github.com/dev-bricks/safe-start-for-codex) | Inicialização defensiva e verificador de ambiente | CLI / Python |
 | [`automizer-for-claude-desktop`](https://github.com/dev-bricks/automizer-for-claude-desktop) | Ponte e kit de automação para Claude Desktop | CLI / Python |
-| [`system-gap-master`](https://github.com/ellmos-ai/system-gap-master) | Analisador de sincronização e divergências entre sistemas | CLI / Python |
-| [`lock-master`](https://github.com/ellmos-ai/lock-master) | Gerenciador de bloqueios de concorrência para arquivos e recursos | CLI / Python |
-| [`ticket-master`](https://github.com/ellmos-ai/ticket-master) | Orquestrador de tickets e issues com prioridade local | CLI / Python |
-| [`clutch`](https://github.com/ellmos-ai/clutch) | Roteador de LLM independente de provedor e mecanismo de orquestração de modelos | CLI / Python |
-| [`memoryhooker`](https://github.com/ellmos-ai/memoryhooker) | Extração de memória de sessão e injetor de hooks | CLI / Python |
-| [`workflowhooker`](https://github.com/ellmos-ai/workflowhooker) | Gatilhos do ciclo de vida de automações de fluxo de trabalho | CLI / Python |
-| [`ellmos-controlcenter-mcp`](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | Servidor MCP para inspeção de sistemas e descoberta de habilidades | MCP |
-| [`ellmos-filecommander-mcp`](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | Servidor MCP para operações locais seguras com arquivos | MCP |
+| [`system-gap-master`](https://github.com/open201miles/system-gap-master) | Analisador de sincronização e divergências entre sistemas | CLI / Python |
+| [`lock-master`](https://github.com/open201miles/lock-master) | Gerenciador de bloqueios de concorrência para arquivos e recursos | CLI / Python |
+| [`ticket-master`](https://github.com/open201miles/ticket-master) | Orquestrador de tickets e issues com prioridade local | CLI / Python |
+| [`clutch`](https://github.com/open201miles/clutch) | Roteador de LLM independente de provedor e mecanismo de orquestração de modelos | CLI / Python |
+| [`memoryhooker`](https://github.com/open201miles/memoryhooker) | Extração de memória de sessão e injetor de hooks | CLI / Python |
+| [`workflowhooker`](https://github.com/open201miles/workflowhooker) | Gatilhos do ciclo de vida de automações de fluxo de trabalho | CLI / Python |
+| [`ellmos-controlcenter-mcp`](https://github.com/open201miles/controlcenter-mcp) | Servidor MCP para inspeção de sistemas e descoberta de habilidades | MCP |
+| [`ellmos-filecommander-mcp`](https://github.com/open201miles/filecommander-mcp) | Servidor MCP para operações locais seguras com arquivos | MCP |
 | [`open-bricks`](https://github.com/open-bricks) | Organização guarda-chuva de ferramentas para desenvolvedores e IA | Portal |
 
 <!-- BEGIN GENERATED ELLMOS BUNDLE DISCOVERY -->

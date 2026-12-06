@@ -13,7 +13,7 @@ Security fixes are actively applied to the current `main` branch.
 
 If you discover a potential security vulnerability, please report it responsibly:
 
-1. **GitHub Private Security Advisory (Preferred):** [Submit an Advisory](https://github.com/ellmos-ai/project-docs-template/security/advisories/new)
+1. **GitHub Private Security Advisory (Preferred):** [Submit an Advisory](https://github.com/open201miles/project-docs-template/security/advisories/new)
 2. **Direct Maintainer Contacts:**
    - Primary: `security@ellmos.ai`
    - Secondary: `support@lukasgeiger.com`
@@ -45,7 +45,7 @@ Sicherheitsupdates werden auf dem aktuellen `main`-Branch bereitgestellt.
 
 Bitte melden Sie Sicherheitslücken diskret und verantwortungsvoll:
 
-1. **GitHub Private Security Advisory (Bevorzugt):** [Sicherheitsbericht einreichen](https://github.com/ellmos-ai/project-docs-template/security/advisories/new)
+1. **GitHub Private Security Advisory (Bevorzugt):** [Sicherheitsbericht einreichen](https://github.com/open201miles/project-docs-template/security/advisories/new)
 2. **Direkter Kontakt zum Maintainer-Team:**
    - Primär: `security@ellmos.ai`
    - Sekundär: `support@lukasgeiger.com`
