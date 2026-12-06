@@ -1,6 +1,6 @@
 # MARKETING-LOG — Discoverability, SEO & Positioning Register
 
-Repository: ellmos-ai/project-docs-template
+Repository: open201miles/project-docs-template
 Verantwortlich: Pfad A & Pfad B Automation (Hygiene, Discoverability, UX & Governance)
 
 ---
@@ -8,7 +8,7 @@ Verantwortlich: Pfad A & Pfad B Automation (Hygiene, Discoverability, UX & Gover
 ## 2026-10-30 — Pfad B: Discoverability, Terminal Execution Session Showcase, Badges Currency, SBOM Re-Audit & Contract Hardening
 
 ### 1. Repository Discoverability & SEO Saturation
-- **Target Repository:** `ellmos-ai/project-docs-template`
+- **Target Repository:** `open201miles/project-docs-template`
 - **Audit Date:** 2026-10-30
 - **Auditor / Automation:** Gemini (Antigravity) — Pfad B (Marketing, Discoverability, README & UX)
 - **Focus:** Quick Start Terminal Walkthrough Showcase, Accurate CLI Parameters (`--target`, `--name`, `--profile`), Badges Currency (Stand 2026-10-30), Level 1 SBOM Re-Audit, RAG Context Synchronization (`llms.txt`), and Automated Contract Test Expansion.
@@ -40,7 +40,7 @@ Verantwortlich: Pfad A & Pfad B Automation (Hygiene, Discoverability, UX & Gover
 ## 2026-10-02 — Pfad A: Repository Hygiene, CI Lifecycle Workflows, Lock Defense, Bilingual Contributing & Metadata Contracts
 
 ### 1. Repository Hygiene & Automation Governance
-- **Target Repository:** `ellmos-ai/project-docs-template`
+- **Target Repository:** `open201miles/project-docs-template`
 - **Audit Date:** 2026-10-02
 - **Focus:** CI Lifecycle Workflows (`auto-assign.yml`, `label-sync.yml`, `labels.yml`), Bilingual Contributing Guidelines (`CONTRIBUTING.md`), Multi-Host Cloud-Sync & Lock Defense, PEP 621 Metadata Parity, Level 1 SBOM Text Companion Re-Audit, and Contract Test Expansion.
 
@@ -62,7 +62,7 @@ Verantwortlich: Pfad A & Pfad B Automation (Hygiene, Discoverability, UX & Gover
 ## 2026-09-29 — Pfad B: Discoverability, Bilateral Dual HTML Anchors, ASCII 4-View Topology, Level 1 SBOM Plain-Text Companion & 20 Topics Saturation
 
 ### 1. Repository Discoverability & SEO Saturation
-- **Target Repository:** `ellmos-ai/project-docs-template`
+- **Target Repository:** `open201miles/project-docs-template`
 - **Audit Date:** 2026-09-29
 - **Focus:** 18-Point Dual Reciprocal Anchors (`sec-01`..`sec-18`), ASCII 4-View Architecture Topology Projection, Plain-Text Level 1 SBOM Companion (`THIRD_PARTY_LICENSES.txt`), PEP 621 20-Keywords Saturation, and Contract Test Hardening.
 
@@ -80,7 +80,7 @@ Verantwortlich: Pfad A & Pfad B Automation (Hygiene, Discoverability, UX & Gover
 ## 2026-09-25 — Pfad A: Repository Hygiene, CI Security Hardening & Contract Test Expansion
 
 ### 1. Repository Hygiene & Automation Readiness
-- **Target Repository:** `ellmos-ai/project-docs-template`
+- **Target Repository:** `open201miles/project-docs-template`
 - **Audit Date:** 2026-09-25
 - **Focus:** Explicit CI Permissions, Patch Rejection Defense, Multi-Host Sync Guardrails, and Contract Test Suite Expansion.
 
@@ -95,7 +95,7 @@ Verantwortlich: Pfad A & Pfad B Automation (Hygiene, Discoverability, UX & Gover
 ## 2026-09-14 — Pfad A: Repository Hygiene, CI Timeout Hardening & Multi-Host Defense
 
 ### 1. Repository Hygiene & Automation Readiness
-- **Target Repository:** `ellmos-ai/project-docs-template`
+- **Target Repository:** `open201miles/project-docs-template`
 - **Audit Date:** 2026-09-14
 - **Focus:** Multi-Host Sync Defense, CI Runaway Protection, Template Scaffolding Hardening, and Contract Test Coverage.
 
