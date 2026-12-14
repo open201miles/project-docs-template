@@ -33,7 +33,7 @@ Thank you for your interest in contributing to **project-docs-template**!
   - Bytecode compilation: `python -m compileall -q .`
   - Linting: `ruff check .`
   - Automated test suite: `python -m pytest -ra -v` (100% green required)
-- **Security Vulnerabilities**: Use the private GitHub Security Advisory (preferred) or the direct contacts listed in [SECURITY.md](SECURITY.md): `security@ellmos.ai`, `support@lukasgeiger.com`, and `lukas@open-bricks.org`. Do not report unpatched vulnerabilities in public issues; the policy requests coordinated disclosure until a patch is released.
+- **Security Vulnerabilities**: Use the private GitHub Security Advisory (preferred) or, if that form is unavailable, the detail-free fallback described in [SECURITY.md](SECURITY.md); there is no monitored security mailbox. Do not report unpatched vulnerabilities in public issues; the policy requests coordinated disclosure until a patch is released.
 
 ---
 
@@ -66,4 +66,4 @@ Vielen Dank für Ihr Interesse an einer Mitarbeit an **project-docs-template**!
   - Bytecode-Prüfung: `python -m compileall -q .`
   - Linter: `ruff check .`
   - Testsuite: `python -m pytest -ra -v` (100% grün erforderlich)
-- **Sicherheitsmeldungen**: Nutze bevorzugt ein privates GitHub Security Advisory oder die direkten Kontakte aus [SECURITY.md](SECURITY.md): `security@ellmos.ai`, `support@lukasgeiger.com` und `lukas@open-bricks.org`. Melde ungepatchte Schwachstellen nicht öffentlich; bis zur Veröffentlichung eines Patches bittet die Richtlinie um koordinierte Offenlegung.
+- **Sicherheitsmeldungen**: Nutze bevorzugt ein privates GitHub Security Advisory oder, falls das Formular nicht verfügbar ist, den detailfreien Ausweichweg aus [SECURITY.md](SECURITY.md); es gibt kein überwachtes Sicherheitspostfach. Melde ungepatchte Schwachstellen nicht öffentlich; bis zur Veröffentlichung eines Patches bittet die Richtlinie um koordinierte Offenlegung.

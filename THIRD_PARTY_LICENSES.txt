@@ -92,7 +92,7 @@ INV-TIER-06   Tiered Scalable Profiles             template/TEMPLATE.md, MINIMAL
 INV-SYNC-07   Multi-Host Cloud-Sync Defense        .gitignore, template/.gitignore, conflict/lock filters
 INV-AUDIT-08  Human-Readable Backlog & Archival    template/TODO.md, template/DONE.md, todo-archive journal
 INV-LIC-09    Permissive Audited Dependency Stack  THIRD_PARTY_LICENSES.md/.txt, test_third_party_licenses
-INV-SLA-10    Dual Security Response SLA           SECURITY.md, 48h response / 5d triage (security@ellmos.ai)
+INV-SLA-10    Dual Security Response SLA           SECURITY.md, 48h response / 5d triage (best-effort, GitHub PVR / fallback)
 
 --------------------------------------------------------------------------------
 4. LICENSE TEXT EXCERPTS & NOTICES
@@ -150,4 +150,4 @@ contributors is strictly limited to intent and gross negligence (Vorsatz und
 grobe Fahrlassigkeit). Mandatory statutory liability for injury to life, body,
 or health remains unaffected.
 
-Security contact and 48-hour response SLA: security@ellmos.ai, security@open-bricks.org
+Security reporting: GitHub Private Vulnerability Reporting or the detail-free fallback in SECURITY.md (no monitored mailbox; 48-hour response is a best-effort target)

@@ -123,9 +123,9 @@ class MetadataAndManifestTests(unittest.TestCase):
         content = self.security_path.read_text(encoding="utf-8")
         self.assertIn("# Security Policy", content, "SECURITY.md missing English heading")
         self.assertIn("Sicherheitsrichtlinie", content, "SECURITY.md missing German section")
-        self.assertIn("security@ellmos.ai", content, "SECURITY.md missing security@ellmos.ai contact")
-        self.assertIn("support@lukasgeiger.com", content, "SECURITY.md missing support@lukasgeiger.com contact")
-        self.assertIn("lukas@open-bricks.org", content, "SECURITY.md missing lukas@open-bricks.org contact")
+        for dead in ("security@ellmos.ai", "support@lukasgeiger.com", "lukas@open-bricks.org"):
+            self.assertNotIn(dead, content, f"SECURITY.md names undeliverable address {dead}")
+        self.assertEqual(content.count("title=Security%20contact%20request"), 2, "SECURITY.md fallback must exist in EN and DE")
         self.assertIn("Zero-Egress", content, "SECURITY.md missing Zero-Egress invariant")
         self.assertIn("Local-First", content, "SECURITY.md missing Local-First invariant")
 
@@ -618,7 +618,7 @@ class MetadataAndManifestTests(unittest.TestCase):
         self.assertIn("Caller Process Context", content)
         self.assertIn("Plan D Architecture", content)
         self.assertIn("T-20260920-167562623", content)
-        self.assertIn("security@ellmos.ai", content)
+        self.assertNotIn("security@ellmos.ai", content)
         for inv in [
             "INV-LOCAL-01",
             "INV-SEC-02",

@@ -435,7 +435,7 @@ The tests cover all profiles, Git initialization, YAML frontmatter repair, workf
 - **Staged Generation and Upgrade Checks**: Generation stages its output beside the target, validates before promotion, and rejects existing non-empty targets. Profile upgrades check managed hashes and unowned collisions before commit; rollback remains conditional.
 - **Supported Versions and Response Policy**: `SECURITY.md` lists `0.1.x` on `main` as best-effort maintenance and prioritizes security fixes, with no guaranteed response time. Versions below `0.1.0` are unsupported.
 
-Report potential vulnerabilities as documented in [`SECURITY.md`](./SECURITY.md): use the GitHub Private Security Advisory (preferred) or the listed direct maintainer contacts. Please do not report unpatched vulnerabilities in public issues; coordinated disclosure is requested until a patch is released. The policy lists `security@ellmos.ai`, `support@lukasgeiger.com`, and `lukas@open-bricks.org`.
+Report potential vulnerabilities as documented in [`SECURITY.md`](./SECURITY.md): use the GitHub Private Security Advisory (preferred) or the detail-free fallback described there (no monitored mailbox). Please do not report unpatched vulnerabilities in public issues; coordinated disclosure is requested until a patch is released.
 
 ---
 
