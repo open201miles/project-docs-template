@@ -430,7 +430,7 @@ python -m unittest discover -s tests -v
 - **分阶段生成与升级检查**：生成时会在目标目录旁准备输出，在放置前进行验证，并拒绝已有的非空目标目录。配置升级会在提交更改前检查受管理文件的哈希和与未管理文件的冲突。回滚仍然是有条件的。
 - **支持的版本与响应策略**：`SECURITY.md`将受支持的`0.1.x`在`main`上的维护说明为尽力而为，并优先处理安全修复。响应时间不作保证。低于`0.1.0`的版本不受支持。
 
-请按照[`SECURITY.md`](./SECURITY.md)中的说明报告潜在漏洞，优先使用GitHub Private Security Advisory，也可使用其中列出的维护者直接联系方式。请勿在公开issue中报告尚未修复的漏洞。策略要求在补丁发布前进行协调披露。 (Fallback while private reporting is unavailable: detail-free issue, see `SECURITY.md`; no monitored mailbox.)
+请按照[`SECURITY.md`](./SECURITY.md)中的说明报告潜在漏洞，优先使用GitHub Private Security Advisory，也可使用其中说明的不含细节的备用途径（没有受监控的邮箱）。请勿在公开issue中报告尚未修复的漏洞。策略要求在补丁发布前进行协调披露。
 
 ---
 

@@ -430,7 +430,7 @@ Las pruebas cubren todos los perfiles, la inicialización de Git, la reparación
 - **Generación y actualización**: la generación prepara los archivos y los valida antes de promocionarlos; las actualizaciones de perfil comprueban archivos administrados y colisiones. Los intentos de restauración son condicionales.
 - **Versiones con mantenimiento**: `0.1.x` en `main` recibe mantenimiento según el mejor esfuerzo, con prioridad para las correcciones de seguridad. No se garantiza un plazo de respuesta. Las versiones anteriores a `0.1.0` no reciben soporte.
 
-Reporta posibles vulnerabilidades según [`SECURITY.md`](./SECURITY. (Fallback while private reporting is unavailable: detail-free issue, see `SECURITY.md`; no monitored mailbox.)
+Reporta posibles vulnerabilidades según [`SECURITY.md`](./SECURITY.md), preferentemente mediante un GitHub Private Security Advisory o mediante la alternativa sin detalles descrita allí (sin buzón supervisado). No publiques vulnerabilidades sin corregir; la política solicita divulgación coordinada hasta que haya una corrección.
 
 ---
 

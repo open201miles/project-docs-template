@@ -129,6 +129,18 @@ class MetadataAndManifestTests(unittest.TestCase):
         self.assertIn("Zero-Egress", content, "SECURITY.md missing Zero-Egress invariant")
         self.assertIn("Local-First", content, "SECURITY.md missing Local-First invariant")
 
+    def test_readme_security_line_is_intact_and_localized_in_every_language(self) -> None:
+        # Review follow-up: README_es.md lost the sentence tail inside the link, and eight translations kept an
+        # English fallback sentence plus a reference to contacts that no longer exist.
+        for readme in sorted(REPO_ROOT.glob("README*.md")):
+            lines = [ln for ln in readme.read_text(encoding="utf-8").splitlines() if "[`SECURITY.md`](./SECURITY" in ln]
+            self.assertEqual(len(lines), 1, f"{readme.name}: expected exactly one SECURITY.md reporting line")
+            line = lines[0]
+            self.assertIn("(./SECURITY.md)", line, f"{readme.name}: link broken")
+            self.assertNotIn("(./SECURITY. ", line, f"{readme.name}: sentence breaks inside the link")
+            self.assertNotIn("Fallback while", line, f"{readme.name}: untranslated fallback sentence")
+            self.assertNotIn("@", line, f"{readme.name}: names a mailbox")
+
     def test_sibling_tools_ecosystem_matrix(self) -> None:
         en_content = self.readme_en_path.read_text(encoding="utf-8")
         de_content = self.readme_de_path.read_text(encoding="utf-8")
