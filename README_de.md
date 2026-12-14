@@ -434,7 +434,7 @@ Die Suite testet jedes Profil, echte Git-Initialisierungen, Frontmatter-Reparatu
 - **Geprüfte Änderungen**: Generierung verwendet Staging; Upgrades prüfen verwaltete Dateien und Kollisionen vor dem Commit. Wiederherstellungsversuche sind bedingt.
 - **Wartungsversionen**: Für `0.1.x` auf `main` gilt best-effort-Wartung; Sicherheitskorrekturen haben Priorität. Eine garantierte Antwortzeit gibt es nicht. Versionen unter `0.1.0` werden nicht unterstützt.
 
-Melde mögliche Schwachstellen nach [`SECURITY.md`](./SECURITY.md), bevorzugt über ein privates GitHub Security Advisory oder an die dort aufgeführten Kontakte: `security@ellmos.ai`, `support@lukasgeiger.com` und `lukas@open-bricks.org`. Bitte melde ungepatchte Schwachstellen nicht öffentlich; die Richtlinie bittet bis zur Veröffentlichung eines Patches um koordinierte Offenlegung.
+Melde mögliche Schwachstellen nach [`SECURITY.md`](./SECURITY.md), bevorzugt über ein privates GitHub Security Advisory oder über den dort beschriebenen detailfreien Ausweichweg (kein überwachtes Postfach). Bitte melde ungepatchte Schwachstellen nicht öffentlich; die Richtlinie bittet bis zur Veröffentlichung eines Patches um koordinierte Offenlegung.
 
 ---
 

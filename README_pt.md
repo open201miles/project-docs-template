@@ -430,7 +430,7 @@ Os testes abrangem todos os perfis, a inicialização do Git, o reparo do front 
 - **Geração em etapas e verificações de atualização**: a geração prepara a saída ao lado do destino, valida antes de aplicá-la ao destino e rejeita destinos existentes e não vazios. As atualizações de perfil verificam os hashes dos arquivos gerenciados e os conflitos com arquivos não gerenciados antes do commit. A reversão é condicional.
 - **Versões com suporte e política de resposta**: `SECURITY.md` lista `0.1.x` em `main` como mantida com melhores esforços e prioriza correções de segurança, sem garantir prazo de resposta. Versões anteriores a `0.1.0` não têm suporte.
 
-Relate possíveis vulnerabilidades conforme as instruções em [`SECURITY.md`](./SECURITY.md): use o GitHub Private Security Advisory, de preferência, ou os contatos diretos dos mantenedores listados. Não relate vulnerabilidades ainda não corrigidas em issues públicas. A política solicita divulgação coordenada até que uma correção seja publicada. Ela lista os endereços `security@ellmos.ai`, `support@lukasgeiger.com` e `lukas@open-bricks.org`.
+Relate possíveis vulnerabilidades conforme as instruções em [`SECURITY.md`](./SECURITY.md): use o GitHub Private Security Advisory, de preferência, ou a alternativa sem detalhes descrita ali (sem caixa de e-mail monitorada). Não relate vulnerabilidades ainda não corrigidas em issues públicas. A política solicita divulgação coordenada até que uma correção seja publicada.
 
 ---
 

@@ -4,6 +4,9 @@ All notable public-facing changes to this repository are documented here.
 
 ## [Unreleased]
 
+### Security Contact Fallback (2026-12-14)
+- **Undeliverable contact addresses removed:** `SECURITY.md` (EN/DE), `CONTRIBUTING.md`, `THIRD_PARTY_LICENSES.md/.txt` and all 11 `README*.md` no longer name the retired security and maintainer mailboxes. Reports go through the GitHub Private Security Advisory; while that form is not enabled, a detail-free "Security contact request" issue is the fallback. Contract tests assert the new wording. Older changelog entries stay historical. Review follow-up (2026-12-14): `README_es.md` regained the sentence tail that had been cut inside the link, and the eight translations that still pointed to "the listed contacts" (ar, bn, fr, hi, ja, pt, ru, zh) now carry a localized detail-free-fallback clause instead of the English sentence; one new contract test pins the line in all 11 READMEs.
+
 ### Root-Steuerkonzepte & Vorlagen-Ausbau (2026-11-21)
 - Add `template/TODO-SUBLIST.md` (`TODO-<BEREICH>.md` blueprint) and expand `template/TODO.md` with task-splitting rules, index navigation, shrink-back guidance, and shared `DONE.md` archival via `_tools/todo-archive`.
 - Add `template/MASTER-REGISTRY.md` (included in `FULL` profile) as central register index and `template/REG-TEMPLATE.md` as generic sub-register blueprint.

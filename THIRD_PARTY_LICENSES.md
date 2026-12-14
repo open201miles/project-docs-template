@@ -27,7 +27,7 @@ Furthermore, `project-docs-template` guarantees:
 7. **Multi-Host Cloud-Sync Defense (INV-SYNC-07):** Both root and scaffold `.gitignore` files defend against cloud synchronization conflicts (`* (kopie)*`, `*-WORKSTATION*`, `*-ASUS-GEI*`) and canonical lock files.
 8. **Human-Readable Backlog & Atomic Archival (INV-AUDIT-08):** Plain-text Markdown task tracking (`TODO.md`, `DONE.md`) with transactional two-file atomic archival (`todo-archive`).
 9. **100% Permissive Audited Dependency Stack (INV-LIC-09):** Zero external runtime dependencies; development and testing tools are strictly MIT/PSFL/Apache-2.0 audited.
-10. **Dual Security Response SLA (INV-SLA-10):** Committed 48-hour response and 5-business-day triage window via canonical security contacts (`security@ellmos.ai`, `security@open-bricks.org`, `support@lukasgeiger.com`).
+10. **Dual Security Response SLA (INV-SLA-10):** Best-effort 48-hour response and 5-business-day triage targets via GitHub Private Vulnerability Reporting or the detail-free fallback in `SECURITY.md` (no contractual guarantee).
 
 ---
 
