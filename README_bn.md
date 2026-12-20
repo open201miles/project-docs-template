@@ -8,7 +8,7 @@
 [![সংস্করণ](https://img.shields.io/badge/version-0.1.2-blue.svg)](./pyproject.toml)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](./pyproject.toml)
 [![প্ল্যাটফর্ম](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](./RELEASE_GATE.md)
-[![Pytest](https://img.shields.io/badge/pytest-74%20passed%20%7C%20100%25-brightgreen.svg)](./tests)
+[![Pytest](https://img.shields.io/badge/pytest-81%20passed%20%7C%20100%25-brightgreen.svg)](./tests)
 [![অবদান](https://img.shields.io/badge/Contributing-Guidelines-blue.svg)](./CONTRIBUTING.md)
 [![গোপনীয়তা: স্থানীয় টুল, টেলিমেট্রি নেই](https://img.shields.io/badge/privacy-local%20tools%20%7C%20no%20telemetry-success.svg)](./SECURITY.md)
 [![নিরাপত্তা](https://img.shields.io/badge/security-Local--First%20%7C%20Deterministic%20Staging-informational.svg)](./SECURITY.md)
@@ -16,13 +16,13 @@
 [![নির্ভরতা তালিকা](https://img.shields.io/badge/dependency--inventory-plain%20text-blue.svg)](./THIRD_PARTY_LICENSES.txt)
 [![চালনার প্রসঙ্গ](https://img.shields.io/badge/execution-invoking_process_context-informational.svg)](./SECURITY.md)
 [![স্বীকৃতি: NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](./NOTICE)
-[![ইকোসিস্টেম: ellmos-ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
-[![সমন্বয়কারী সংস্থা: open-bricks](https://img.shields.io/badge/Umbrella-open--bricks-blueviolet.svg)](https://github.com/open-bricks)
+[![ইকোসিস্টেম: open201miles](https://img.shields.io/badge/Ecosystem-open201miles-blue.svg)](https://github.com/open201miles)
+[![পণ্য: mile201](https://img.shields.io/badge/Product-mile201-blueviolet.svg)](https://open201miles.github.io)
 [![LLM-এর জন্য প্রস্তুত: llms.txt](https://img.shields.io/badge/LLM--Ready-llms.txt-orange.svg)](./llms.txt)
 [![CI](https://github.com/open201miles/project-docs-template/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/project-docs-template/actions/workflows/ci.yml)
 [![ভাষা: Deutsch](https://img.shields.io/badge/Language-Deutsch-blue.svg)](./README_de.md)
 [![লাইসেন্স: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
-[![সর্বশেষ পরীক্ষা](https://img.shields.io/badge/last%20checked-2026--10--30-informational.svg)](./MARKETING-LOG.txt)
+[![সর্বশেষ পরীক্ষা](https://img.shields.io/badge/last%20checked-2026--12--20-informational.svg)](./MARKETING-LOG.txt)
 [![তৃতীয় পক্ষের লাইসেন্স](https://img.shields.io/badge/licenses-zero--dependency%20%7C%20MIT-brightgreen.svg)](./THIRD_PARTY_LICENSES.md)
 [![বিপণন লগ](https://img.shields.io/badge/marketing-Pfad%20A%20%26%20B%20%7C%20Active-blueviolet.svg)](./MARKETING-LOG.txt)
 
@@ -30,7 +30,7 @@
 কর্মপ্রবাহ, হালকা টুল এবং LLM-উপযোগী প্রকল্প-স্মৃতি।
 
 > [!NOTE]
-> **AI / LLM সূচিকরণ**: AI এজেন্ট ও স্বয়ংক্রিয় টুল [llms.txt](llms.txt) দেখে মেশিনে-পাঠযোগ্য সারাংশ, অনুসন্ধান শব্দ এবং দ্ব্যর্থতা নিরসনের তথ্য পেতে পারে। সর্বশেষ পরীক্ষা: **2026-10-30**।
+> **AI / LLM সূচিকরণ**: AI এজেন্ট ও স্বয়ংক্রিয় টুল [llms.txt](llms.txt) দেখে মেশিনে-পাঠযোগ্য সারাংশ, অনুসন্ধান শব্দ এবং দ্ব্যর্থতা নিরসনের তথ্য পেতে পারে। সর্বশেষ পরীক্ষা: **2026-12-20**।
 
 > স্বাধীন প্রকল্প, Anthropic, OpenAI বা Google-এর সঙ্গে কোনো সংশ্লিষ্টতা নেই।
 > [ট্রেডমার্ক](#trademarks) দেখুন।
@@ -451,25 +451,25 @@ python -m unittest discover -s tests -v
 
 ## <a id="sec-16"></a><a id="ecosystem--sibling-tools"></a><a id="bundles-and-partners"></a>16. বান্ডল, অংশীদার ও ইকোসিস্টেমের সংশ্লিষ্ট সরঞ্জাম
 
-`project-docs-template` হলো [`ellmos-ai`](https://github.com/ellmos-ai) ইকোসিস্টেম এবং বৃহত্তর [`open-bricks`](https://github.com/open-bricks) ওপেন-সোর্স সমষ্টির একটি গুরুত্বপূর্ণ স্ক্যাফোল্ডিং উপাদান:
+`project-docs-template` হলো [`open201miles`](https://github.com/open201miles) (`mile201`) ওপেন-সোর্স ইকোসিস্টেম এবং [`13upto200`](https://github.com/13upto200)-এর সহচর টুলসমষ্টির একটি গুরুত্বপূর্ণ স্ক্যাফোল্ডিং উপাদান:
 
 | রিপোজিটরি | উদ্দেশ্য | প্রধান ইন্টারফেস |
 |:---|:---|:---|
 | [`policy-registry`](https://github.com/open201miles/policy-registry) | স্বাক্ষরিত অর্পণসহ মেশিন-পাঠযোগ্য নীতির রেজিস্ট্রি | CLI / API / MCP |
-| [`DevCenter`](https://github.com/dev-bricks/DevCenter) | স্থানীয়-প্রথম Python IDE ও ডেভেলপার টুলকিট | GUI / PySide6 |
-| [`CodeBox`](https://github.com/dev-bricks/CodeBox) | ডেস্কটপ কোড এডিটর ও IDE | GUI / PySide6 |
-| [`companion-for-agy`](https://github.com/ellmos-ai/companion-for-agy) | Antigravity AI এজেন্টের জন্য এক্সটেনশন ও সহচর টুলসমষ্টি | CLI / Node.js |
-| [`safe-start-for-codex`](https://github.com/dev-bricks/safe-start-for-codex) | প্রতিরক্ষামূলক বুটস্ট্র্যাপিং ও পরিবেশ যাচাইকারী | CLI / Python |
-| [`automizer-for-claude-desktop`](https://github.com/dev-bricks/automizer-for-claude-desktop) | Claude Desktop-এর জন্য ব্রিজ ও অটোমেশন টুলকিট | CLI / Python |
+| [`DevCenter`](https://github.com/13upto200/DevCenter) | স্থানীয়-প্রথম Python IDE ও ডেভেলপার টুলকিট | GUI / PySide6 |
+| [`CodeBox`](https://github.com/13upto200/CodeBox) | ডেস্কটপ কোড এডিটর ও IDE | GUI / PySide6 |
+| [`companion-for-agy`](https://github.com/13upto200/companion-for-agy) | Antigravity AI এজেন্টের জন্য এক্সটেনশন ও সহচর টুলসমষ্টি | CLI / Node.js |
+| [`safe-start-for-codex`](https://github.com/13upto200/safe-start-for-codex) | প্রতিরক্ষামূলক বুটস্ট্র্যাপিং ও পরিবেশ যাচাইকারী | CLI / Python |
+| [`automizer-for-claude-desktop`](https://github.com/13upto200/automizer-for-claude-desktop) | Claude Desktop-এর জন্য ব্রিজ ও অটোমেশন টুলকিট | CLI / Python |
 | [`system-gap-master`](https://github.com/open201miles/system-gap-master) | সিস্টেমজুড়ে সিঙ্ক ও অমিল বিশ্লেষক | CLI / Python |
 | [`lock-master`](https://github.com/open201miles/lock-master) | ফাইল ও রিসোর্সে সমসাময়িক প্রবেশের লক ব্যবস্থাপক | CLI / Python |
 | [`ticket-master`](https://github.com/open201miles/ticket-master) | স্থানীয়-প্রথম ইস্যু ও টিকিট অর্কেস্ট্রেটর | CLI / Python |
 | [`clutch`](https://github.com/open201miles/clutch) | প্রোভাইডার-নিরপেক্ষ LLM রাউটার ও মডেল অর্কেস্ট্রেশন ইঞ্জিন | CLI / Python |
 | [`memoryhooker`](https://github.com/open201miles/memoryhooker) | সেশন মেমরি আহরণ ও হুক ইনজেক্টর | CLI / Python |
 | [`workflowhooker`](https://github.com/open201miles/workflowhooker) | ওয়ার্কফ্লো অটোমেশনের জীবনচক্র ট্রিগার | CLI / Python |
-| [`ellmos-controlcenter-mcp`](https://github.com/open201miles/controlcenter-mcp) | সিস্টেম পরিদর্শন ও স্কিল আবিষ্কারের জন্য MCP সার্ভার | MCP |
-| [`ellmos-filecommander-mcp`](https://github.com/open201miles/filecommander-mcp) | নিরাপদ স্থানীয় ফাইল কার্যক্রমের জন্য MCP সার্ভার | MCP |
-| [`open-bricks`](https://github.com/open-bricks) | ডেভেলপার ও AI সরঞ্জামের ছাতাসংগঠন | পোর্টাল |
+| [`controlcenter-mcp`](https://github.com/open201miles/controlcenter-mcp) | সিস্টেম পরিদর্শন ও স্কিল আবিষ্কারের জন্য MCP সার্ভার | MCP |
+| [`filecommander-mcp`](https://github.com/open201miles/filecommander-mcp) | নিরাপদ স্থানীয় ফাইল কার্যক্রমের জন্য MCP সার্ভার | MCP |
+| [`open201miles.github.io`](https://open201miles.github.io) | ইন্টারেক্টিভ `mile201` মডিউল সার্কিট ম্যাপ ও স্ট্যাক কম্পোজার পোর্টাল | পোর্টাল |
 
 <!-- BEGIN GENERATED ELLMOS BUNDLE DISCOVERY -->
 ### Bundles and Partners Discovery Projection

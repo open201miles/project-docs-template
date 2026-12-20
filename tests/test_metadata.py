@@ -97,8 +97,8 @@ class MetadataAndManifestTests(unittest.TestCase):
             "pytest",
             "license-MIT",
             "Language-",
-            "Ecosystem-ellmos",
-            "Umbrella-open",
+            "Ecosystem-open201miles",
+            "Product-mile201",
             "LLM--Ready",
             "zero--dependency",
             "marketing-",
@@ -153,7 +153,7 @@ class MetadataAndManifestTests(unittest.TestCase):
             "companion-for-agy",
             "lock-master",
             "system-gap-master",
-            "open-bricks",
+            "open201miles.github.io",
         ]
         for sibling in key_siblings:
             self.assertIn(sibling, en_content, f"Sibling tool {sibling} missing in README.md matrix")
@@ -194,8 +194,9 @@ class MetadataAndManifestTests(unittest.TestCase):
         self.assertIn("Operating System :: MacOS", content)
         self.assertIn("Documentation =", content)
         self.assertIn("Security =", content)
-        self.assertIn("Umbrella =", content)
-        self.assertIn("https://open-bricks.org", content)
+        self.assertIn("Ecosystem =", content)
+        self.assertIn('"Circuit Map" =', content)
+        self.assertIn("https://open201miles.github.io", content)
         self.assertIn('"Third-Party Licenses" =', content)
         self.assertIn('"Marketing Log" =', content)
         self.assertIn('"LLM Ready" =', content)
@@ -402,8 +403,9 @@ class MetadataAndManifestTests(unittest.TestCase):
         notice_content = notice_path.read_text(encoding="utf-8")
         self.assertIn("project-docs-template", notice_content)
         self.assertIn("Copyright (c) 2026 Lukas Geiger", notice_content)
-        self.assertIn("ellmos-ai", notice_content)
-        self.assertIn("open-bricks", notice_content)
+        self.assertIn("open201miles", notice_content)
+        self.assertIn("mile201", notice_content)
+        self.assertIn("13upto200", notice_content)
         self.assertIn("MIT License", notice_content)
 
     def test_pep639_license_files_contract(self) -> None:
@@ -584,6 +586,7 @@ class MetadataAndManifestTests(unittest.TestCase):
         """Verify pyproject.toml keywords list matches all 20 saturated GitHub topics."""
         pyproject = self.pyproject_path.read_text(encoding="utf-8")
         expected_topics = [
+            "13upto200",
             "agent-ready",
             "antigravity",
             "claude-code",
@@ -591,15 +594,14 @@ class MetadataAndManifestTests(unittest.TestCase):
             "developer-tools",
             "documentation-template",
             "documentation-tools",
-            "ellmos",
-            "ellmos-ai",
             "governance",
             "llm-agents",
             "llm-documentation",
             "local-first",
             "markdown",
+            "mile201",
             "multi-agent",
-            "open-bricks",
+            "open201miles",
             "project-docs",
             "project-template",
             "session-handoff",
@@ -650,7 +652,7 @@ class MetadataAndManifestTests(unittest.TestCase):
         wf_path = REPO_ROOT / ".github" / "workflows" / "auto-assign.yml"
         self.assertTrue(wf_path.is_file(), "auto-assign.yml missing")
         content = wf_path.read_text(encoding="utf-8")
-        self.assertIn("actions/github-script@v7", content)
+        self.assertRegex(content, r"uses:\s+actions/github-script@(?:v\d+|[0-9a-f]{40})\b")
         self.assertIn("timeout-minutes: 5", content)
         self.assertIn("pull-requests: write", content)
         self.assertIn("issues: write", content)
@@ -661,7 +663,7 @@ class MetadataAndManifestTests(unittest.TestCase):
         wf_path = REPO_ROOT / ".github" / "workflows" / "label-sync.yml"
         self.assertTrue(wf_path.is_file(), "label-sync.yml missing")
         content = wf_path.read_text(encoding="utf-8")
-        self.assertIn("EndBug/label-sync@v2", content)
+        self.assertRegex(content, r"uses:\s+EndBug/label-sync@(?:v\d+|[0-9a-f]{40})\b")
         self.assertIn("timeout-minutes: 5", content)
         self.assertIn("issues: write", content)
 
@@ -690,7 +692,10 @@ class MetadataAndManifestTests(unittest.TestCase):
             'Contributing = "https://github.com/open201miles/project-docs-template/blob/main/CONTRIBUTING.md"',
             content,
         )
-        self.assertIn("--basetemp=.pytest_temp", content)
+        self.assertNotIn("--basetemp", content)
+        conftest_path = REPO_ROOT / "tests" / "conftest.py"
+        self.assertTrue(conftest_path.is_file(), "tests/conftest.py missing")
+        self.assertIn("pytest_configure", conftest_path.read_text(encoding="utf-8"))
 
     def test_extended_multihost_and_agent_lock_defense(self) -> None:
         """Verify root and template .gitignore defend against multi-host tokens and agent locks."""
@@ -798,6 +803,31 @@ class MetadataAndManifestTests(unittest.TestCase):
         for token in ("MASTER-REGISTRY.md", "MOVED-STUB.md", "TODO-SUBLIST.md", "REG-TEMPLATE.md", "CUT-AND-CLUE.md"):
             self.assertIn(token, en_content, f"{token} missing in README.md")
             self.assertIn(token, de_content, f"{token} missing in README_de.md")
+
+
+    def test_phase5_visible_naming_all_eleven_readmes(self) -> None:
+        """Verify all 11 README*.md guides carry open201miles/mile201/13upto200 links and zero retired org URLs."""
+        readmes = sorted(REPO_ROOT.glob("README*.md"))
+        self.assertEqual(len(readmes), 11, f"Expected 11 README*.md files, found {len(readmes)}")
+        retired_urls = (
+            "https://github.com/open-bricks",
+            "https://open-bricks.org",
+            "https://github.com/dev-bricks/",
+            "https://github.com/ellmos-ai",
+        )
+        required_tokens = (
+            "Ecosystem-open201miles-blue.svg",
+            "Product-mile201-blueviolet.svg",
+            "https://open201miles.github.io",
+            "https://github.com/13upto200/DevCenter",
+            "https://github.com/13upto200/companion-for-agy",
+        )
+        for readme in readmes:
+            text = readme.read_text(encoding="utf-8")
+            for bad in retired_urls:
+                self.assertNotIn(bad, text, f"{readme.name} still references retired URL {bad}")
+            for req in required_tokens:
+                self.assertIn(req, text, f"{readme.name} missing required Phase 5 token {req}")
 
 
 if __name__ == "__main__":

@@ -4,6 +4,10 @@ All notable public-facing changes to this repository are documented here.
 
 ## [Unreleased]
 
+### Phase 5 Stage 2 Ecosystem Naming & Contract Hygiene (2026-12-20)
+- **Visible `open201miles` / `mile201` branding & live sibling links:** Updated all 11 `README*.md` guides (`EN`, `DE`, `ES`, `FR`, `PT`, `RU`, `ZH`, `JA`, `AR`, `HI`, `BN`), `NOTICE`, `llms.txt`, and `pyproject.toml` keywords/URLs from retired `ellmos-ai` / `open-bricks` / `dev-bricks` links to `open201miles` (`https://github.com/open201miles`), `mile201` (`https://open201miles.github.io`), and `13upto200` (`https://github.com/13upto200`). Preserved `ellmos-module.v2.json` (`ellmos.module.v2`), generated bundle discovery projections, and package version `0.1.2`.
+- **CWD-safe `pytest` temporary directory & version-resilient Action tests:** Removed relative `--basetemp=.pytest_temp` from `pyproject.toml` `addopts` in favor of a root-anchored `tests/conftest.py` hook (`T-20261114-932985855`) and made workflow Action contract assertions resilient across major/SHA bumps (`T-20261216-833936277`).
+
 ### Security Contact Fallback (2026-12-14)
 - **Undeliverable contact addresses removed:** `SECURITY.md` (EN/DE), `CONTRIBUTING.md`, `THIRD_PARTY_LICENSES.md/.txt` and all 11 `README*.md` no longer name the retired security and maintainer mailboxes. Reports go through the GitHub Private Security Advisory; while that form is not enabled, a detail-free "Security contact request" issue is the fallback. Contract tests assert the new wording. Older changelog entries stay historical. Review follow-up (2026-12-14): `README_es.md` regained the sentence tail that had been cut inside the link, and the eight translations that still pointed to "the listed contacts" (ar, bn, fr, hi, ja, pt, ru, zh) now carry a localized detail-free-fallback clause instead of the English sentence; one new contract test pins the line in all 11 READMEs.
 

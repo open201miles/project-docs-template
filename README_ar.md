@@ -8,7 +8,7 @@
 [![الإصدار](https://img.shields.io/badge/version-0.1.2-blue.svg)](./pyproject.toml)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](./pyproject.toml)
 [![المنصات](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](./RELEASE_GATE.md)
-[![Pytest](https://img.shields.io/badge/pytest-74%20passed%20%7C%20100%25-brightgreen.svg)](./tests)
+[![Pytest](https://img.shields.io/badge/pytest-81%20passed%20%7C%20100%25-brightgreen.svg)](./tests)
 [![المساهمة](https://img.shields.io/badge/Contributing-Guidelines-blue.svg)](./CONTRIBUTING.md)
 [![الخصوصية: أدوات محلية دون قياس عن بُعد](https://img.shields.io/badge/privacy-local%20tools%20%7C%20no%20telemetry-success.svg)](./SECURITY.md)
 [![الأمان](https://img.shields.io/badge/security-Local--First%20%7C%20Deterministic%20Staging-informational.svg)](./SECURITY.md)
@@ -16,13 +16,13 @@
 [![جرد التبعيات](https://img.shields.io/badge/dependency--inventory-plain%20text-blue.svg)](./THIRD_PARTY_LICENSES.txt)
 [![سياق التنفيذ](https://img.shields.io/badge/execution-invoking_process_context-informational.svg)](./SECURITY.md)
 [![الإسناد: NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](./NOTICE)
-[![المنظومة: ellmos-ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
-[![المنظمة الجامعة: open-bricks](https://img.shields.io/badge/Umbrella-open--bricks-blueviolet.svg)](https://github.com/open-bricks)
+[![المنظومة: open201miles](https://img.shields.io/badge/Ecosystem-open201miles-blue.svg)](https://github.com/open201miles)
+[![المنتج: mile201](https://img.shields.io/badge/Product-mile201-blueviolet.svg)](https://open201miles.github.io)
 [![جاهز لنماذج LLM: llms.txt](https://img.shields.io/badge/LLM--Ready-llms.txt-orange.svg)](./llms.txt)
 [![CI](https://github.com/open201miles/project-docs-template/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/project-docs-template/actions/workflows/ci.yml)
 [![اللغة: Deutsch](https://img.shields.io/badge/Language-Deutsch-blue.svg)](./README_de.md)
 [![الترخيص: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
-[![آخر تحقق](https://img.shields.io/badge/last%20checked-2026--10--30-informational.svg)](./MARKETING-LOG.txt)
+[![آخر تحقق](https://img.shields.io/badge/last%20checked-2026--12--20-informational.svg)](./MARKETING-LOG.txt)
 [![تراخيص الجهات الخارجية](https://img.shields.io/badge/licenses-zero--dependency%20%7C%20MIT-brightgreen.svg)](./THIRD_PARTY_LICENSES.md)
 [![سجل التسويق](https://img.shields.io/badge/marketing-Pfad%20A%20%26%20B%20%7C%20Active-blueviolet.svg)](./MARKETING-LOG.txt)
 
@@ -30,7 +30,7 @@
 وسير العمل والأدوات الخفيفة وذاكرة للمشروع ملائمة لنماذج LLM.
 
 > [!NOTE]
-> **فهرسة AI / LLM**: يمكن لوكلاء AI والأدوات المؤتمتة الاطلاع على [llms.txt](llms.txt) للحصول على ملخص قابل للقراءة آلياً ومصطلحات بحث وتفاصيل لإزالة الالتباس. آخر تحقق: **2026-10-30**.
+> **فهرسة AI / LLM**: يمكن لوكلاء AI والأدوات المؤتمتة الاطلاع على [llms.txt](llms.txt) للحصول على ملخص قابل للقراءة آلياً ومصطلحات بحث وتفاصيل لإزالة الالتباس. آخر تحقق: **2026-12-20**.
 
 > مشروع مستقل غير تابع لـ Anthropic أو OpenAI أو Google.
 > راجع [العلامات التجارية](#trademarks).
@@ -451,25 +451,25 @@ python -m unittest discover -s tests -v
 
 ## <a id="sec-16"></a><a id="ecosystem--sibling-tools"></a><a id="bundles-and-partners"></a>16. الحزم والشركاء والأدوات المرتبطة بالمنظومة
 
-يُعد `project-docs-template` مكوّناً أساسياً لإنشاء هياكل المشروعات ضمن منظومة [`ellmos-ai`](https://github.com/ellmos-ai) والتجمع الشامل المفتوح المصدر [`open-bricks`](https://github.com/open-bricks):
+يُعد `project-docs-template` مكوّناً أساسياً لإنشاء هياكل المشروعات ضمن منظومة [`open201miles`](https://github.com/open201miles) (`mile201`) مفتوحة المصدر إلى جانب الأدوات المساندة في [`13upto200`](https://github.com/13upto200):
 
 | المستودع | الغرض | الواجهة الأساسية |
 |:---|:---|:---|
 | [`policy-registry`](https://github.com/open201miles/policy-registry) | سجل سياسات مقروء آلياً مع تفويضات موقعة | CLI / API / MCP |
-| [`DevCenter`](https://github.com/dev-bricks/DevCenter) | بيئة Python IDE محلية أولاً ومجموعة أدوات للمطورين | GUI / PySide6 |
-| [`CodeBox`](https://github.com/dev-bricks/CodeBox) | محرر شيفرة لسطح المكتب وبيئة IDE | GUI / PySide6 |
-| [`companion-for-agy`](https://github.com/ellmos-ai/companion-for-agy) | امتداد ومجموعة أدوات مصاحبة لوكلاء Antigravity AI | CLI / Node.js |
-| [`safe-start-for-codex`](https://github.com/dev-bricks/safe-start-for-codex) | تهيئة أولية دفاعية ومدقق للبيئة | CLI / Python |
-| [`automizer-for-claude-desktop`](https://github.com/dev-bricks/automizer-for-claude-desktop) | جسر وأدوات أتمتة لـ Claude Desktop | CLI / Python |
+| [`DevCenter`](https://github.com/13upto200/DevCenter) | بيئة Python IDE محلية أولاً ومجموعة أدوات للمطورين | GUI / PySide6 |
+| [`CodeBox`](https://github.com/13upto200/CodeBox) | محرر شيفرة لسطح المكتب وبيئة IDE | GUI / PySide6 |
+| [`companion-for-agy`](https://github.com/13upto200/companion-for-agy) | امتداد ومجموعة أدوات مصاحبة لوكلاء Antigravity AI | CLI / Node.js |
+| [`safe-start-for-codex`](https://github.com/13upto200/safe-start-for-codex) | تهيئة أولية دفاعية ومدقق للبيئة | CLI / Python |
+| [`automizer-for-claude-desktop`](https://github.com/13upto200/automizer-for-claude-desktop) | جسر وأدوات أتمتة لـ Claude Desktop | CLI / Python |
 | [`system-gap-master`](https://github.com/open201miles/system-gap-master) | مزامنة بين الأنظمة وتحليل الاختلافات | CLI / Python |
 | [`lock-master`](https://github.com/open201miles/lock-master) | مدير أقفال التزامن للملفات والموارد | CLI / Python |
 | [`ticket-master`](https://github.com/open201miles/ticket-master) | منسق محلي أولاً للمشكلات والتذاكر | CLI / Python |
 | [`clutch`](https://github.com/open201miles/clutch) | موجّه LLM محايد تجاه مزودي الخدمة ومحرك لتنسيق النماذج | CLI / Python |
 | [`memoryhooker`](https://github.com/open201miles/memoryhooker) | استخراج ذاكرة الجلسة وحقن الخطافات | CLI / Python |
 | [`workflowhooker`](https://github.com/open201miles/workflowhooker) | مشغلات دورة حياة أتمتة سير العمل | CLI / Python |
-| [`ellmos-controlcenter-mcp`](https://github.com/open201miles/controlcenter-mcp) | خادم MCP لفحص النظام واكتشاف المهارات | MCP |
-| [`ellmos-filecommander-mcp`](https://github.com/open201miles/filecommander-mcp) | خادم MCP لعمليات الملفات المحلية الآمنة | MCP |
-| [`open-bricks`](https://github.com/open-bricks) | منظمة جامعة لأدوات المطورين والذكاء الاصطناعي | بوابة |
+| [`controlcenter-mcp`](https://github.com/open201miles/controlcenter-mcp) | خادم MCP لفحص النظام واكتشاف المهارات | MCP |
+| [`filecommander-mcp`](https://github.com/open201miles/filecommander-mcp) | خادم MCP لعمليات الملفات المحلية الآمنة | MCP |
+| [`open201miles.github.io`](https://open201miles.github.io) | خريطة تفاعلية لوحدات `mile201` وبوابة تكوين الحزم | بوابة |
 
 <!-- BEGIN GENERATED ELLMOS BUNDLE DISCOVERY -->
 ### Bundles and Partners Discovery Projection

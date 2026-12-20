@@ -30,6 +30,7 @@ classifiers = [
     "Topic :: Software Development :: Build Tools",
 ]
 keywords = [
+    "13upto200",
     "agent-ready",
     "antigravity",
     "claude-code",
@@ -37,15 +38,14 @@ keywords = [
     "developer-tools",
     "documentation-template",
     "documentation-tools",
-    "ellmos",
-    "ellmos-ai",
     "governance",
     "llm-agents",
     "llm-documentation",
     "local-first",
     "markdown",
+    "mile201",
     "multi-agent",
-    "open-bricks",
+    "open201miles",
     "project-docs",
     "project-template",
     "session-handoff",
@@ -68,11 +68,12 @@ Security = "https://github.com/open201miles/project-docs-template/blob/main/SECU
 Notice = "https://github.com/open201miles/project-docs-template/blob/main/NOTICE"
 "Marketing Log" = "https://github.com/open201miles/project-docs-template/blob/main/MARKETING-LOG.txt"
 "LLM Ready" = "https://github.com/open201miles/project-docs-template/blob/main/llms.txt"
-Umbrella = "https://open-bricks.org"
+Ecosystem = "https://github.com/open201miles"
+"Circuit Map" = "https://open201miles.github.io"
 
 [tool.pytest.ini_options]
 minversion = "7.0"
-addopts = "-ra -v --basetemp=.pytest_temp"
+addopts = "-ra -v"
 pythonpath = ["."]
 testpaths = ["tests"]
 python_files = ["test_*.py"]
