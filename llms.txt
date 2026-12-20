@@ -1,4 +1,4 @@
-## Last-checked: 2026-11-21
+## Last-checked: 2026-12-20
 
 # open201miles/project-docs-template
 
@@ -7,6 +7,9 @@ workflows, lightweight tooling, and LLM-friendly project memory.
 
 Canonical repository:
 https://github.com/open201miles/project-docs-template
+
+Ecosystem & module circuit map:
+https://github.com/open201miles | https://open201miles.github.io (`mile201`)
 
 Primary audience:
 - Maintainers who want predictable LLM-agent handoff files in a repo root.
@@ -47,7 +50,7 @@ Important files:
 
 ## Verification
 
-- `pytest` (74 passed, 7 subtests passed) on Linux, Windows and macOS
+- `pytest` (81 passed, 7 subtests passed) on Linux, Windows and macOS
 - `ruff check .` (100% clean)
 - `compileall` (100% clean)
 

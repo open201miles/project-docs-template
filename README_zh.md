@@ -8,7 +8,7 @@
 [![版本](https://img.shields.io/badge/version-0.1.2-blue.svg)](./pyproject.toml)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](./pyproject.toml)
 [![平台](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](./RELEASE_GATE.md)
-[![Pytest](https://img.shields.io/badge/pytest-74%20passed%20%7C%20100%25-brightgreen.svg)](./tests)
+[![Pytest](https://img.shields.io/badge/pytest-81%20passed%20%7C%20100%25-brightgreen.svg)](./tests)
 [![贡献指南](https://img.shields.io/badge/Contributing-Guidelines-blue.svg)](./CONTRIBUTING.md)
 [![隐私：本地工具，无遥测](https://img.shields.io/badge/privacy-local%20tools%20%7C%20no%20telemetry-success.svg)](./SECURITY.md)
 [![安全](https://img.shields.io/badge/security-Local--First%20%7C%20Deterministic%20Staging-informational.svg)](./SECURITY.md)
@@ -16,13 +16,13 @@
 [![依赖项清单](https://img.shields.io/badge/dependency--inventory-plain%20text-blue.svg)](./THIRD_PARTY_LICENSES.txt)
 [![执行上下文](https://img.shields.io/badge/execution-invoking_process_context-informational.svg)](./SECURITY.md)
 [![署名信息：NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](./NOTICE)
-[![生态系统：ellmos-ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
-[![统筹组织：open-bricks](https://img.shields.io/badge/Umbrella-open--bricks-blueviolet.svg)](https://github.com/open-bricks)
+[![生态系统：open201miles](https://img.shields.io/badge/Ecosystem-open201miles-blue.svg)](https://github.com/open201miles)
+[![产品：mile201](https://img.shields.io/badge/Product-mile201-blueviolet.svg)](https://open201miles.github.io)
 [![适用于LLM：llms.txt](https://img.shields.io/badge/LLM--Ready-llms.txt-orange.svg)](./llms.txt)
 [![CI](https://github.com/open201miles/project-docs-template/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/project-docs-template/actions/workflows/ci.yml)
 [![语言：Deutsch](https://img.shields.io/badge/Language-Deutsch-blue.svg)](./README_de.md)
 [![许可证：MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
-[![最后检查日期](https://img.shields.io/badge/last%20checked-2026--10--30-informational.svg)](./MARKETING-LOG.txt)
+[![最后检查日期](https://img.shields.io/badge/last%20checked-2026--12--20-informational.svg)](./MARKETING-LOG.txt)
 [![第三方许可证](https://img.shields.io/badge/licenses-zero--dependency%20%7C%20MIT-brightgreen.svg)](./THIRD_PARTY_LICENSES.md)
 [![营销日志](https://img.shields.io/badge/marketing-Pfad%20A%20%26%20B%20%7C%20Active-blueviolet.svg)](./MARKETING-LOG.txt)
 
@@ -30,7 +30,7 @@
 以及工作流、轻量工具和适合 LLM 使用的项目记忆。
 
 > [!NOTE]
-> **AI / LLM 索引**：AI 智能体和自动化工具可以查看 [llms.txt](llms.txt)，获取机器可读的摘要、搜索词和消歧说明。最后检查日期：**2026-10-30**。
+> **AI / LLM 索引**：AI 智能体和自动化工具可以查看 [llms.txt](llms.txt)，获取机器可读的摘要、搜索词和消歧说明。最后检查日期：**2026-12-20**。
 
 > 本项目独立维护，与 Anthropic、OpenAI 或 Google 无关联。
 > 参阅[商标](#trademarks)。
@@ -451,25 +451,25 @@ python -m unittest discover -s tests -v
 
 ## <a id="sec-16"></a><a id="ecosystem--sibling-tools"></a><a id="bundles-and-partners"></a>16. 生态系统中的套件、合作方与关联工具
 
-`project-docs-template`是[`ellmos-ai`](https://github.com/ellmos-ai)生态系统以及上层开源组织[`open-bricks`](https://github.com/open-bricks)中的重要项目骨架组件：
+`project-docs-template`是[`open201miles`](https://github.com/open201miles)（`mile201`）开源生态系统中的重要项目骨架组件，并与[`13upto200`](https://github.com/13upto200)中的配套工具协同工作：
 
 | 仓库 | 用途 | 主要接口 |
 |:---|:---|:---|
 | [`policy-registry`](https://github.com/open201miles/policy-registry) | 带签名委托的机器可读策略注册表 | CLI / API / MCP |
-| [`DevCenter`](https://github.com/dev-bricks/DevCenter) | 本地优先的Python IDE和开发者工具集 | GUI / PySide6 |
-| [`CodeBox`](https://github.com/dev-bricks/CodeBox) | 桌面代码编辑器和IDE | GUI / PySide6 |
-| [`companion-for-agy`](https://github.com/ellmos-ai/companion-for-agy) | 面向Antigravity AI智能体的扩展与配套工具套件 | CLI / Node.js |
-| [`safe-start-for-codex`](https://github.com/dev-bricks/safe-start-for-codex) | 防护性启动配置和环境验证工具 | CLI / Python |
-| [`automizer-for-claude-desktop`](https://github.com/dev-bricks/automizer-for-claude-desktop) | Claude Desktop桥接与自动化工具包 | CLI / Python |
+| [`DevCenter`](https://github.com/13upto200/DevCenter) | 本地优先的Python IDE和开发者工具集 | GUI / PySide6 |
+| [`CodeBox`](https://github.com/13upto200/CodeBox) | 桌面代码编辑器和IDE | GUI / PySide6 |
+| [`companion-for-agy`](https://github.com/13upto200/companion-for-agy) | 面向Antigravity AI智能体的扩展与配套工具套件 | CLI / Node.js |
+| [`safe-start-for-codex`](https://github.com/13upto200/safe-start-for-codex) | 防护性启动配置和环境验证工具 | CLI / Python |
+| [`automizer-for-claude-desktop`](https://github.com/13upto200/automizer-for-claude-desktop) | Claude Desktop桥接与自动化工具包 | CLI / Python |
 | [`system-gap-master`](https://github.com/open201miles/system-gap-master) | 跨系统同步与差异分析 | CLI / Python |
 | [`lock-master`](https://github.com/open201miles/lock-master) | 文件和资源并发锁管理器 | CLI / Python |
 | [`ticket-master`](https://github.com/open201miles/ticket-master) | 本地优先的问题与工单编排器 | CLI / Python |
 | [`clutch`](https://github.com/open201miles/clutch) | 提供商中立的LLM路由器和模型编排引擎 | CLI / Python |
 | [`memoryhooker`](https://github.com/open201miles/memoryhooker) | 会话记忆提取与钩子注入器 | CLI / Python |
 | [`workflowhooker`](https://github.com/open201miles/workflowhooker) | 工作流自动化生命周期触发器 | CLI / Python |
-| [`ellmos-controlcenter-mcp`](https://github.com/open201miles/controlcenter-mcp) | 用于系统检查和技能发现的MCP服务器 | MCP |
-| [`ellmos-filecommander-mcp`](https://github.com/open201miles/filecommander-mcp) | 用于安全本地文件操作的MCP服务器 | MCP |
-| [`open-bricks`](https://github.com/open-bricks) | 面向开发者和AI工具的统筹组织 | 门户 |
+| [`controlcenter-mcp`](https://github.com/open201miles/controlcenter-mcp) | 用于系统检查和技能发现的MCP服务器 | MCP |
+| [`filecommander-mcp`](https://github.com/open201miles/filecommander-mcp) | 用于安全本地文件操作的MCP服务器 | MCP |
+| [`open201miles.github.io`](https://open201miles.github.io) | 交互式`mile201`模块电路图与技术栈组合门户 | 门户 |
 
 <!-- BEGIN GENERATED ELLMOS BUNDLE DISCOVERY -->
 ### Bundles and Partners Discovery Projection

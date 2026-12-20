@@ -8,7 +8,7 @@
 [![Version](https://img.shields.io/badge/version-0.1.2-blue.svg)](./pyproject.toml)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](./pyproject.toml)
 [![Plateforme](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](./RELEASE_GATE.md)
-[![Tests](https://img.shields.io/badge/pytest-74%20passed%20%7C%20100%25-brightgreen.svg)](./tests)
+[![Tests](https://img.shields.io/badge/pytest-81%20passed%20%7C%20100%25-brightgreen.svg)](./tests)
 [![Contribution](https://img.shields.io/badge/Contributing-Guidelines-blue.svg)](./CONTRIBUTING.md)
 [![Confidentialité : outils locaux, sans télémétrie](https://img.shields.io/badge/privacy-local%20tools%20%7C%20no%20telemetry-success.svg)](./SECURITY.md)
 [![Sécurité](https://img.shields.io/badge/security-Local--First%20%7C%20Deterministic%20Staging-informational.svg)](./SECURITY.md)
@@ -16,13 +16,13 @@
 [![Inventaire des dépendances](https://img.shields.io/badge/dependency--inventory-plain%20text-blue.svg)](./THIRD_PARTY_LICENSES.txt)
 [![Contexte d’exécution](https://img.shields.io/badge/execution-invoking_process_context-informational.svg)](./SECURITY.md)
 [![Attribution : NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](./NOTICE)
-[![Écosystème : ellmos-ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
-[![Organisation faîtière : open-bricks](https://img.shields.io/badge/Umbrella-open--bricks-blueviolet.svg)](https://github.com/open-bricks)
+[![Écosystème : open201miles](https://img.shields.io/badge/Ecosystem-open201miles-blue.svg)](https://github.com/open201miles)
+[![Produit : mile201](https://img.shields.io/badge/Product-mile201-blueviolet.svg)](https://open201miles.github.io)
 [![Prêt pour les LLM : llms.txt](https://img.shields.io/badge/LLM--Ready-llms.txt-orange.svg)](./llms.txt)
 [![CI](https://github.com/open201miles/project-docs-template/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/project-docs-template/actions/workflows/ci.yml)
 [![Langue : Deutsch](https://img.shields.io/badge/Language-Deutsch-blue.svg)](./README_de.md)
 [![Licence : MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
-[![Dernière vérification](https://img.shields.io/badge/last%20checked-2026--10--30-informational.svg)](./MARKETING-LOG.txt)
+[![Dernière vérification](https://img.shields.io/badge/last%20checked-2026--12--20-informational.svg)](./MARKETING-LOG.txt)
 [![Licences tierces](https://img.shields.io/badge/licenses-zero--dependency%20%7C%20MIT-brightgreen.svg)](./THIRD_PARTY_LICENSES.md)
 [![Journal marketing](https://img.shields.io/badge/marketing-Pfad%20A%20%26%20B%20%7C%20Active-blueviolet.svg)](./MARKETING-LOG.txt)
 
@@ -30,7 +30,7 @@ Modèle de documentation de projet prêt pour les agents, avec START/STATE/TODO/
 des flux de travail, des outils légers et une mémoire de projet adaptée aux LLM.
 
 > [!NOTE]
-> **Indexation IA / LLM** : les agents IA et les outils automatisés peuvent consulter [llms.txt](llms.txt) pour obtenir un résumé lisible par machine, des termes de recherche et des précisions de désambiguïsation. Dernière vérification : **2026-10-30**.
+> **Indexation IA / LLM** : les agents IA et les outils automatisés peuvent consulter [llms.txt](llms.txt) pour obtenir un résumé lisible par machine, des termes de recherche et des précisions de désambiguïsation. Dernière vérification : **2026-12-20**.
 
 > Projet indépendant, sans affiliation avec Anthropic, OpenAI ou Google.
 > Voir [Marques](#trademarks).
@@ -451,25 +451,25 @@ Les licences déclarées des dépendances d’exécution et de développement, a
 
 ## <a id="sec-16"></a><a id="ecosystem--sibling-tools"></a><a id="bundles-and-partners"></a>16. Bundles, partenaires et outils de l’écosystème
 
-`project-docs-template` est un composant essentiel de création de squelettes de projet au sein de l’écosystème [`ellmos-ai`](https://github.com/ellmos-ai) et du collectif open source [`open-bricks`](https://github.com/open-bricks) qui les chapeaute :
+`project-docs-template` est un composant essentiel de création de squelettes de projet au sein de l’écosystème open source [`open201miles`](https://github.com/open201miles) (`mile201`), aux côtés des outils complémentaires de [`13upto200`](https://github.com/13upto200) :
 
 | Dépôt | Fonction | Interface principale |
 |:---|:---|:---|
 | [`policy-registry`](https://github.com/open201miles/policy-registry) | Registre de politiques lisible par machine avec délégations signées | CLI / API / MCP |
-| [`DevCenter`](https://github.com/dev-bricks/DevCenter) | IDE Python local et boîte à outils pour développeurs | GUI / PySide6 |
-| [`CodeBox`](https://github.com/dev-bricks/CodeBox) | Éditeur de code de bureau et IDE | GUI / PySide6 |
-| [`companion-for-agy`](https://github.com/ellmos-ai/companion-for-agy) | Extension et suite compagnon pour les agents IA Antigravity | CLI / Node.js |
-| [`safe-start-for-codex`](https://github.com/dev-bricks/safe-start-for-codex) | Initialisation défensive et vérification de l’environnement | CLI / Python |
-| [`automizer-for-claude-desktop`](https://github.com/dev-bricks/automizer-for-claude-desktop) | Pont de connexion et boîte à outils d’automatisation pour Claude Desktop | CLI / Python |
+| [`DevCenter`](https://github.com/13upto200/DevCenter) | IDE Python local et boîte à outils pour développeurs | GUI / PySide6 |
+| [`CodeBox`](https://github.com/13upto200/CodeBox) | Éditeur de code de bureau et IDE | GUI / PySide6 |
+| [`companion-for-agy`](https://github.com/13upto200/companion-for-agy) | Extension et suite compagnon pour les agents IA Antigravity | CLI / Node.js |
+| [`safe-start-for-codex`](https://github.com/13upto200/safe-start-for-codex) | Initialisation défensive et vérification de l’environnement | CLI / Python |
+| [`automizer-for-claude-desktop`](https://github.com/13upto200/automizer-for-claude-desktop) | Pont de connexion et boîte à outils d’automatisation pour Claude Desktop | CLI / Python |
 | [`system-gap-master`](https://github.com/open201miles/system-gap-master) | Synchronisation intersystèmes et analyse des divergences | CLI / Python |
 | [`lock-master`](https://github.com/open201miles/lock-master) | Gestionnaire de verrous pour fichiers et ressources partagés | CLI / Python |
 | [`ticket-master`](https://github.com/open201miles/ticket-master) | Orchestrateur local de tickets et de suivi des demandes | CLI / Python |
 | [`clutch`](https://github.com/open201miles/clutch) | Routeur LLM indépendant des fournisseurs et moteur d’orchestration de modèles | CLI / Python |
 | [`memoryhooker`](https://github.com/open201miles/memoryhooker) | Extraction de mémoire de session et injection de hooks | CLI / Python |
 | [`workflowhooker`](https://github.com/open201miles/workflowhooker) | Déclencheurs de cycle de vie pour l’automatisation des workflows | CLI / Python |
-| [`ellmos-controlcenter-mcp`](https://github.com/open201miles/controlcenter-mcp) | Serveur MCP pour l’inspection du système et la recherche de compétences | MCP |
-| [`ellmos-filecommander-mcp`](https://github.com/open201miles/filecommander-mcp) | Serveur MCP pour les opérations locales sur les fichiers avec protections | MCP |
-| [`open-bricks`](https://github.com/open-bricks) | Organisation faîtière d’outils pour développeurs et IA | Portail |
+| [`controlcenter-mcp`](https://github.com/open201miles/controlcenter-mcp) | Serveur MCP pour l’inspection du système et la recherche de compétences | MCP |
+| [`filecommander-mcp`](https://github.com/open201miles/filecommander-mcp) | Serveur MCP pour les opérations locales sur les fichiers avec protections | MCP |
+| [`open201miles.github.io`](https://open201miles.github.io) | Carte interactive des modules `mile201` et portail de composition de piles | Portail |
 
 <!-- BEGIN GENERATED ELLMOS BUNDLE DISCOVERY -->
 ### Bundles and Partners Discovery Projection

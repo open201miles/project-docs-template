@@ -8,7 +8,7 @@
 [![バージョン](https://img.shields.io/badge/version-0.1.2-blue.svg)](./pyproject.toml)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](./pyproject.toml)
 [![プラットフォーム](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](./RELEASE_GATE.md)
-[![Pytest](https://img.shields.io/badge/pytest-74%20passed%20%7C%20100%25-brightgreen.svg)](./tests)
+[![Pytest](https://img.shields.io/badge/pytest-81%20passed%20%7C%20100%25-brightgreen.svg)](./tests)
 [![コントリビューション](https://img.shields.io/badge/Contributing-Guidelines-blue.svg)](./CONTRIBUTING.md)
 [![プライバシー：ローカルツール、テレメトリーなし](https://img.shields.io/badge/privacy-local%20tools%20%7C%20no%20telemetry-success.svg)](./SECURITY.md)
 [![セキュリティ](https://img.shields.io/badge/security-Local--First%20%7C%20Deterministic%20Staging-informational.svg)](./SECURITY.md)
@@ -16,13 +16,13 @@
 [![依存関係一覧](https://img.shields.io/badge/dependency--inventory-plain%20text-blue.svg)](./THIRD_PARTY_LICENSES.txt)
 [![実行コンテキスト](https://img.shields.io/badge/execution-invoking_process_context-informational.svg)](./SECURITY.md)
 [![著作権表示：NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](./NOTICE)
-[![エコシステム：ellmos-ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
-[![統括組織：open-bricks](https://img.shields.io/badge/Umbrella-open--bricks-blueviolet.svg)](https://github.com/open-bricks)
+[![エコシステム：open201miles](https://img.shields.io/badge/Ecosystem-open201miles-blue.svg)](https://github.com/open201miles)
+[![プロダクト：mile201](https://img.shields.io/badge/Product-mile201-blueviolet.svg)](https://open201miles.github.io)
 [![LLM対応：llms.txt](https://img.shields.io/badge/LLM--Ready-llms.txt-orange.svg)](./llms.txt)
 [![CI](https://github.com/open201miles/project-docs-template/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/project-docs-template/actions/workflows/ci.yml)
 [![言語：Deutsch](https://img.shields.io/badge/Language-Deutsch-blue.svg)](./README_de.md)
 [![ライセンス：MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
-[![最終確認日](https://img.shields.io/badge/last%20checked-2026--10--30-informational.svg)](./MARKETING-LOG.txt)
+[![最終確認日](https://img.shields.io/badge/last%20checked-2026--12--20-informational.svg)](./MARKETING-LOG.txt)
 [![サードパーティライセンス](https://img.shields.io/badge/licenses-zero--dependency%20%7C%20MIT-brightgreen.svg)](./THIRD_PARTY_LICENSES.md)
 [![マーケティング記録](https://img.shields.io/badge/marketing-Pfad%20A%20%26%20B%20%7C%20Active-blueviolet.svg)](./MARKETING-LOG.txt)
 
@@ -30,7 +30,7 @@ START/STATE/TODO/DONEを備えた、エージェント対応のプロジェク�
 ワークフロー、軽量なツール、LLMに適したプロジェクトメモリーを提供します。
 
 > [!NOTE]
-> **AI / LLM向けインデックス**：AIエージェントや自動化ツールは[llms.txt](llms.txt)を参照して、機械可読な概要、検索語、曖昧さを解消する情報を確認できます。最終確認日：**2026-10-30**。
+> **AI / LLM向けインデックス**：AIエージェントや自動化ツールは[llms.txt](llms.txt)を参照して、機械可読な概要、検索語、曖昧さを解消する情報を確認できます。最終確認日：**2026-12-20**。
 
 > Anthropic、OpenAI、Googleとは提携していない独立プロジェクトです。
 > [商標](#trademarks)を参照してください。
@@ -451,25 +451,25 @@ python -m unittest discover -s tests -v
 
 ## <a id="sec-16"></a><a id="ecosystem--sibling-tools"></a><a id="bundles-and-partners"></a>16. バンドル、パートナー、エコシステムの関連ツール
 
-`project-docs-template`は[`ellmos-ai`](https://github.com/ellmos-ai)エコシステムと、その上位にあるオープンソースの集合体[`open-bricks`](https://github.com/open-bricks)において、プロジェクト雛形を作成するための重要なコンポーネントです：
+`project-docs-template`は[`open201miles`](https://github.com/open201miles)（`mile201`）オープンソース・エコシステムと[`13upto200`](https://github.com/13upto200)の関連ツール群において、プロジェクト雛形を作成するための重要なコンポーネントです：
 
 | リポジトリ | 目的 | 主なインターフェース |
 |:---|:---|:---|
 | [`policy-registry`](https://github.com/open201miles/policy-registry) | 署名済み委任を扱う機械可読なポリシーレジストリ | CLI / API / MCP |
-| [`DevCenter`](https://github.com/dev-bricks/DevCenter) | ローカル優先のPython IDEと開発者向けツールキット | GUI / PySide6 |
-| [`CodeBox`](https://github.com/dev-bricks/CodeBox) | デスクトップ向けコードエディター兼IDE | GUI / PySide6 |
-| [`companion-for-agy`](https://github.com/ellmos-ai/companion-for-agy) | Antigravity AIエージェント向け拡張機能とコンパニオンツール一式 | CLI / Node.js |
-| [`safe-start-for-codex`](https://github.com/dev-bricks/safe-start-for-codex) | 防御的な初期設定と環境検証ツール | CLI / Python |
-| [`automizer-for-claude-desktop`](https://github.com/dev-bricks/automizer-for-claude-desktop) | Claude Desktop用の連携・自動化ツールキット | CLI / Python |
+| [`DevCenter`](https://github.com/13upto200/DevCenter) | ローカル優先のPython IDEと開発者向けツールキット | GUI / PySide6 |
+| [`CodeBox`](https://github.com/13upto200/CodeBox) | デスクトップ向けコードエディター兼IDE | GUI / PySide6 |
+| [`companion-for-agy`](https://github.com/13upto200/companion-for-agy) | Antigravity AIエージェント向け拡張機能とコンパニオンツール一式 | CLI / Node.js |
+| [`safe-start-for-codex`](https://github.com/13upto200/safe-start-for-codex) | 防御的な初期設定と環境検証ツール | CLI / Python |
+| [`automizer-for-claude-desktop`](https://github.com/13upto200/automizer-for-claude-desktop) | Claude Desktop用の連携・自動化ツールキット | CLI / Python |
 | [`system-gap-master`](https://github.com/open201miles/system-gap-master) | システム間の同期と差異分析 | CLI / Python |
 | [`lock-master`](https://github.com/open201miles/lock-master) | ファイルとリソースの同時利用を管理するロックマネージャー | CLI / Python |
 | [`ticket-master`](https://github.com/open201miles/ticket-master) | ローカル優先の課題・チケット管理オーケストレーター | CLI / Python |
 | [`clutch`](https://github.com/open201miles/clutch) | プロバイダーに依存しないLLMルーターおよびモデルオーケストレーションエンジン | CLI / Python |
 | [`memoryhooker`](https://github.com/open201miles/memoryhooker) | セッションメモリーの抽出とフックの注入 | CLI / Python |
 | [`workflowhooker`](https://github.com/open201miles/workflowhooker) | ワークフロー自動化のライフサイクルトリガー | CLI / Python |
-| [`ellmos-controlcenter-mcp`](https://github.com/open201miles/controlcenter-mcp) | システム検査とスキル検索のためのMCPサーバー | MCP |
-| [`ellmos-filecommander-mcp`](https://github.com/open201miles/filecommander-mcp) | ローカルファイル操作を安全に行うMCPサーバー | MCP |
-| [`open-bricks`](https://github.com/open-bricks) | 開発者向け・AI向けツールを統括する組織 | ポータル |
+| [`controlcenter-mcp`](https://github.com/open201miles/controlcenter-mcp) | システム検査とスキル検索のためのMCPサーバー | MCP |
+| [`filecommander-mcp`](https://github.com/open201miles/filecommander-mcp) | ローカルファイル操作を安全に行うMCPサーバー | MCP |
+| [`open201miles.github.io`](https://open201miles.github.io) | インタラクティブな`mile201`モジュール回路図・スタック構成ポータル | ポータル |
 
 <!-- BEGIN GENERATED ELLMOS BUNDLE DISCOVERY -->
 ### Bundles and Partners Discovery Projection
