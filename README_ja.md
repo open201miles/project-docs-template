@@ -8,7 +8,6 @@
 [![バージョン](https://img.shields.io/badge/version-0.1.2-blue.svg)](./pyproject.toml)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](./pyproject.toml)
 [![プラットフォーム](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](./RELEASE_GATE.md)
-[![Pytest](https://img.shields.io/badge/pytest-81%20passed%20%7C%20100%25-brightgreen.svg)](./tests)
 [![コントリビューション](https://img.shields.io/badge/Contributing-Guidelines-blue.svg)](./CONTRIBUTING.md)
 [![プライバシー：ローカルツール、テレメトリーなし](https://img.shields.io/badge/privacy-local%20tools%20%7C%20no%20telemetry-success.svg)](./SECURITY.md)
 [![セキュリティ](https://img.shields.io/badge/security-Local--First%20%7C%20Deterministic%20Staging-informational.svg)](./SECURITY.md)
@@ -202,15 +201,6 @@ sequenceDiagram
 | **個人開発者とオープンソースメンテナー** | 大がかりなプロジェクト管理SaaSを使わずに、課題、機能バックログ、リリース履歴を管理すること。 | 手間の少ないMarkdownタスク管理（`TODO.md`、`DONE.md`）に、ジャーナル付きアーカイブツール（`todo-archive`）と標準の`CHANGELOG.md`を組み合わせます。 | `TODO.md`、`DONE.md`、`_tools/todo-archive`、`CHANGELOG.md` |
 | **エンタープライズアーキテクチャ／AIガバナンスの責任者** | 監査可能な意思決定記録やコンプライアンスの透明性が不足していること、企業のエージェントワークフローで誤ってデータが外部に送信されるリスク。 | アーキテクチャ決定記録（`DECISIONS.md`）、`SECURITY.md`に記載されたローカル優先の原則、実行時の外部依存関係がない構成。 | `DECISIONS.md`、`SECURITY.md`、`THIRD_PARTY_LICENSES.md` |
 | **研究・科学パイプラインの開発者** | 複雑な多段階の実験パイプラインは、数週間にわたる自律的なLLM推論の実行中に変化していくことがあります。 | 拡張可能なFULLプロファイルに、運用手順書（`WORKFLOWS.md`）、ドメイン用語集（`GLOSSARY.md`）、自動化された表の同期（`workflows-sync`）が含まれます。 | `WORKFLOWS.md`、`GLOSSARY.md`、`_tools/workflows-sync` |
-
-### 関心度の高い検索クエリ
-- `agent-ready project documentation template`
-- `claude code documentation scaffold`
-- `multi-agent session handoff state start todo done`
-- `offline local-first project template python`
-- `zero-egress developer scaffolding stdlib`
-- `deterministic documentation staging and profile upgrades`
-- `llm friendly project memory repository template`
 
 ---
 

@@ -8,7 +8,6 @@
 [![Version](https://img.shields.io/badge/version-0.1.2-blue.svg)](./pyproject.toml)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](./pyproject.toml)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](./RELEASE_GATE.md)
-[![Pytest](https://img.shields.io/badge/pytest-81%20passed%20%7C%20100%25-brightgreen.svg)](./tests)
 [![Mitwirken](https://img.shields.io/badge/Mitwirken-Richtlinien-blue.svg)](./CONTRIBUTING.md)
 [![Datenschutz: lokale Tools, keine Telemetrie](https://img.shields.io/badge/privacy-local%20tools%20%7C%20no%20telemetry-success.svg)](./SECURITY.md)
 [![Security](https://img.shields.io/badge/security-Local--First%20%7C%20Deterministic%20Staging-informational.svg)](./SECURITY.md)
@@ -40,7 +39,7 @@ Workflows, leichtgewichtigen Tools und KI-freundlichem Projektgedächtnis.
 1. [Management-Zusammenfassung & Kernidentität](#management-zusammenfassung--kernidentitaet)
 2. [Visuelle Architektur-Topologie & Entkoppelte Schichten](#visuelle-architektur-topologie)
 3. [Ende-zu-Ende Multi-Agenten-Lebenszyklus & Tooling-Ablauf](#ende-zu-ende-lebenszyklus)
-4. [Zielgruppen & High-Intent SEO-Suchanfragen](#zielgruppen--kern-anwendungsfaelle)
+4. [Zielgruppen](#zielgruppen--kern-anwendungsfaelle)
 5. [Projektumfang und Grenzen](#vergleichsmatrix-gegenueber-alternativen)
 6. [Governance & Laufzeit-Invarianten Matrix](#governance--laufzeit-invarianten)
 7. [Einsatzszenarien für diese Vorlage](#verwendungsszenarien)
@@ -202,15 +201,6 @@ sequenceDiagram
 | **Solo-Entwickler:innen und Open-Source-Maintainer:innen** | Aufgaben, Rückstände und Veröffentlichungshistorie ohne aufwendiges Projektmanagement verwalten. | Markdown-Aufgabenlisten (`TODO.md`, `DONE.md`) mit dem journalgestützten Werkzeug `todo-archive` und dem standardmäßigen `CHANGELOG.md`. | `TODO.md`, `DONE.md`, `_tools/todo-archive`, `CHANGELOG.md` |
 | **Verantwortliche für Architektur und KI-Governance** | Bedarf an nachvollziehbaren Architekturentscheidungen und Schutz vor unbeabsichtigtem Datenabfluss in Agentenabläufen. | `DECISIONS.md` dokumentiert Entscheidungen; `SECURITY.md` beschreibt den lokalen Betrieb der Vorlagenerzeugung und aufgeführten Wartungsskripte. | `DECISIONS.md`, `SECURITY.md`, `THIRD_PARTY_LICENSES.md` |
 | **Forschungs- & Pipeline-Entwickler** | Komplexe mehrstufige Experimentier-Pipelines driften über Wochen autonomer KI-Ausführungen ab. | Skalierbares FULL-Profil mit standardisierten Runbooks (`WORKFLOWS.md`), Terminologie-Definitionen (`GLOSSARY.md`) und tabellensicherem Tabellen-Sync (`workflows-sync`). | `WORKFLOWS.md`, `GLOSSARY.md`, `_tools/workflows-sync` |
-
-### High-Intent Suchbegriffe (Auffindbarkeit)
-- `agenten-fähiges Projekt-Dokumentations-Template`
-- `Claude Code Dokumentationsgerüst`
-- `Multi-Agenten Sitzungsübergabe Start State Todo Done`
-- `Offline Local-First Projektvorlage Python`
-- `Zero-Egress Entwickler Scaffolding Standardbibliothek`
-- `deterministisches Staging und Profil-Upgrades`
-- `LLM-optimierte Repository-Dokumentation`
 
 ---
 

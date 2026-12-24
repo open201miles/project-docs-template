@@ -8,7 +8,6 @@
 [![Версия](https://img.shields.io/badge/version-0.1.2-blue.svg)](./pyproject.toml)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](./pyproject.toml)
 [![Платформы](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](./RELEASE_GATE.md)
-[![Pytest](https://img.shields.io/badge/pytest-81%20passed%20%7C%20100%25-brightgreen.svg)](./tests)
 [![Участие в разработке](https://img.shields.io/badge/Contributing-Guidelines-blue.svg)](./CONTRIBUTING.md)
 [![Конфиденциальность: локальные инструменты, без телеметрии](https://img.shields.io/badge/privacy-local%20tools%20%7C%20no%20telemetry-success.svg)](./SECURITY.md)
 [![Безопасность](https://img.shields.io/badge/security-Local--First%20%7C%20Deterministic%20Staging-informational.svg)](./SECURITY.md)
@@ -202,15 +201,6 @@ sequenceDiagram
 | **Независимые разработчики и сопровождающие проекты с открытым исходным кодом** | Управление задачами, списком функций и историей выпусков без тяжёлой SaaS-платформы для управления проектами. | Простые списки задач в Markdown (`TODO.md`, `DONE.md`), инструмент архивирования с журналом (`todo-archive`) и стандартный `CHANGELOG.md`. | `TODO.md`, `DONE.md`, `_tools/todo-archive`, `CHANGELOG.md` |
 | **Руководители по корпоративной архитектуре и управлению ИИ** | Недостаток проверяемой истории решений и прозрачности соответствия требованиям, а также риск случайной передачи данных во внешнюю сеть в корпоративных процессах с агентами. | Записи архитектурных решений (`DECISIONS.md`), строгие задокументированные принципы локальной работы в `SECURITY.md` и отсутствие внешних зависимостей во время выполнения. | `DECISIONS.md`, `SECURITY.md`, `THIRD_PARTY_LICENSES.md` |
 | **Разработчики исследовательских и научных конвейеров** | Сложные многоэтапные экспериментальные конвейеры могут постепенно меняться за недели автономной работы LLM. | Масштабируемый профиль FULL с операционными инструкциями (`WORKFLOWS.md`), терминологией предметной области (`GLOSSARY.md`) и автоматической синхронизацией таблиц (`workflows-sync`). | `WORKFLOWS.md`, `GLOSSARY.md`, `_tools/workflows-sync` |
-
-### Поисковые запросы для привлечения заинтересованной аудитории
-- `agent-ready project documentation template`
-- `claude code documentation scaffold`
-- `multi-agent session handoff state start todo done`
-- `offline local-first project template python`
-- `zero-egress developer scaffolding stdlib`
-- `deterministic documentation staging and profile upgrades`
-- `llm friendly project memory repository template`
 
 ---
 

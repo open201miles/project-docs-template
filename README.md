@@ -8,7 +8,6 @@
 [![Version](https://img.shields.io/badge/version-0.1.2-blue.svg)](./pyproject.toml)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](./pyproject.toml)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](./RELEASE_GATE.md)
-[![Pytest](https://img.shields.io/badge/pytest-81%20passed%20%7C%20100%25-brightgreen.svg)](./tests)
 [![Contributing](https://img.shields.io/badge/Contributing-Guidelines-blue.svg)](./CONTRIBUTING.md)
 [![Privacy: Local Tools, No Telemetry](https://img.shields.io/badge/privacy-local%20tools%20%7C%20no%20telemetry-success.svg)](./SECURITY.md)
 [![Security](https://img.shields.io/badge/security-Local--First%20%7C%20Deterministic%20Staging-informational.svg)](./SECURITY.md)
@@ -40,7 +39,7 @@ workflows, lightweight tooling, and LLM-friendly project memory.
 1. [Executive Summary & Core Identity](#executive-summary--core-identity)
 2. [Visual Architecture Topology & Decoupled Layers](#visual-architecture-topology)
 3. [End-to-End Multi-Agent Lifecycle & Tooling Flow](#end-to-end-multi-agent-lifecycle)
-4. [Target Personas & High-Intent SEO Queries](#target-personas--core-use-cases)
+4. [Target Personas](#target-personas--core-use-cases)
 5. [Project Capabilities & Limits](#comparative-matrix-vs-alternatives)
 6. [Governance & Runtime Invariants Matrix](#governance--runtime-invariants)
 7. [When to Use This Template](#use-this-template-when)
@@ -202,15 +201,6 @@ sequenceDiagram
 | **Solo Developers & Open-Source Maintainers** | Juggling issues, feature backlogs, and release histories without a heavy project-management SaaS platform. | Minimal-overhead Markdown task loops (`TODO.md`, `DONE.md`) paired with the journaled archival tool (`todo-archive`) and standard `CHANGELOG.md`. | `TODO.md`, `DONE.md`, `_tools/todo-archive`, `CHANGELOG.md` |
 | **Enterprise Architecture & AI Governance Leads** | Lack of auditable decision trails, compliance transparency, and risk of accidental data egress in corporate agent workflows. | Architecture Decision Records (`DECISIONS.md`), strict `SECURITY.md` local-first invariants, and zero external runtime dependencies. | `DECISIONS.md`, `SECURITY.md`, `THIRD_PARTY_LICENSES.md` |
 | **Research & Scientific Pipeline Developers** | Complex multi-stage experiment pipelines drift over weeks of autonomous LLM reasoning runs. | Scalable FULL profile with operational runbooks (`WORKFLOWS.md`), domain terminology (`GLOSSARY.md`), and automated table sync (`workflows-sync`). | `WORKFLOWS.md`, `GLOSSARY.md`, `_tools/workflows-sync` |
-
-### High-Intent Discovery Search Queries
-- `agent-ready project documentation template`
-- `claude code documentation scaffold`
-- `multi-agent session handoff state start todo done`
-- `offline local-first project template python`
-- `zero-egress developer scaffolding stdlib`
-- `deterministic documentation staging and profile upgrades`
-- `llm friendly project memory repository template`
 
 ---
 

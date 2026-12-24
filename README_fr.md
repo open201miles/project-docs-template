@@ -8,7 +8,6 @@
 [![Version](https://img.shields.io/badge/version-0.1.2-blue.svg)](./pyproject.toml)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](./pyproject.toml)
 [![Plateforme](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](./RELEASE_GATE.md)
-[![Tests](https://img.shields.io/badge/pytest-81%20passed%20%7C%20100%25-brightgreen.svg)](./tests)
 [![Contribution](https://img.shields.io/badge/Contributing-Guidelines-blue.svg)](./CONTRIBUTING.md)
 [![Confidentialité : outils locaux, sans télémétrie](https://img.shields.io/badge/privacy-local%20tools%20%7C%20no%20telemetry-success.svg)](./SECURITY.md)
 [![Sécurité](https://img.shields.io/badge/security-Local--First%20%7C%20Deterministic%20Staging-informational.svg)](./SECURITY.md)
@@ -202,15 +201,6 @@ sequenceDiagram
 | **Développeurs indépendants et mainteneurs open source** | Gérer les problèmes, les listes de fonctionnalités et l’historique des versions sans plateforme SaaS de gestion de projet lourde. | Des listes de tâches Markdown légères (`TODO.md`, `DONE.md`), l’outil d’archivage avec journal (`todo-archive`) et le `CHANGELOG.md` standard. | `TODO.md`, `DONE.md`, `_tools/todo-archive`, `CHANGELOG.md` |
 | **Responsables de l’architecture d’entreprise et de la gouvernance de l’IA** | Absence de traces vérifiables des décisions, besoin de transparence sur la conformité et risque de sortie accidentelle de données dans les flux de travail avec agents. | Les décisions d’architecture (`DECISIONS.md`), les règles local-first documentées dans `SECURITY.md` et l’absence de dépendances externes à l’exécution. | `DECISIONS.md`, `SECURITY.md`, `THIRD_PARTY_LICENSES.md` |
 | **Développeurs de pipelines de recherche et scientifiques** | Des pipelines expérimentaux complexes, composés de plusieurs étapes, peuvent dériver au fil de semaines d’exécutions de raisonnement par LLM. | Le profil FULL, évolutif, propose des procédures opérationnelles (`WORKFLOWS.md`), la terminologie du domaine (`GLOSSARY.md`) et la synchronisation automatisée de tableaux (`workflows-sync`). | `WORKFLOWS.md`, `GLOSSARY.md`, `_tools/workflows-sync` |
-
-### Requêtes de recherche à forte intention
-- `agent-ready project documentation template`
-- `claude code documentation scaffold`
-- `multi-agent session handoff state start todo done`
-- `offline local-first project template python`
-- `zero-egress developer scaffolding stdlib`
-- `deterministic documentation staging and profile upgrades`
-- `llm friendly project memory repository template`
 
 ---
 

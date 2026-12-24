@@ -8,7 +8,6 @@
 [![الإصدار](https://img.shields.io/badge/version-0.1.2-blue.svg)](./pyproject.toml)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](./pyproject.toml)
 [![المنصات](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](./RELEASE_GATE.md)
-[![Pytest](https://img.shields.io/badge/pytest-81%20passed%20%7C%20100%25-brightgreen.svg)](./tests)
 [![المساهمة](https://img.shields.io/badge/Contributing-Guidelines-blue.svg)](./CONTRIBUTING.md)
 [![الخصوصية: أدوات محلية دون قياس عن بُعد](https://img.shields.io/badge/privacy-local%20tools%20%7C%20no%20telemetry-success.svg)](./SECURITY.md)
 [![الأمان](https://img.shields.io/badge/security-Local--First%20%7C%20Deterministic%20Staging-informational.svg)](./SECURITY.md)
@@ -202,15 +201,6 @@ sequenceDiagram
 | **المطورون المستقلون ومشرفو البرمجيات مفتوحة المصدر** | التعامل مع المشكلات وقوائم الميزات وسجل الإصدارات من دون منصة SaaS ثقيلة لإدارة المشروعات. | دورات مهام Markdown بسيطة (`TODO.md` و`DONE.md`) مع أداة الأرشفة المسجلة (`todo-archive`) وملف `CHANGELOG.md` القياسي. | `TODO.md` و`DONE.md` و`_tools/todo-archive` و`CHANGELOG.md` |
 | **مسؤولو بنية المؤسسات وحوكمة AI** | نقص سجلات القرارات القابلة للتدقيق وشفافية الامتثال، مع خطر خروج البيانات عن غير قصد في سير عمل الوكلاء المؤسسي. | سجلات قرارات البنية (`DECISIONS.md`) وثوابت محلية صارمة موثقة في `SECURITY.md` وعدم وجود تبعيات خارجية وقت التشغيل. | `DECISIONS.md` و`SECURITY.md` و`THIRD_PARTY_LICENSES.md` |
 | **مطورو مسارات البحث والعلوم** | قد تنحرف مسارات التجارب المعقدة متعددة المراحل خلال أسابيع من عمليات استدلال LLM المستقلة. | يتضمن الملف التعريفي FULL القابل للتوسع أدلة تشغيل (`WORKFLOWS.md`) ومصطلحات المجال (`GLOSSARY.md`) ومزامنة آلية للجداول (`workflows-sync`). | `WORKFLOWS.md` و`GLOSSARY.md` و`_tools/workflows-sync` |
-
-### استعلامات البحث عالية النية
-- `agent-ready project documentation template`
-- `claude code documentation scaffold`
-- `multi-agent session handoff state start todo done`
-- `offline local-first project template python`
-- `zero-egress developer scaffolding stdlib`
-- `deterministic documentation staging and profile upgrades`
-- `llm friendly project memory repository template`
 
 ---
 

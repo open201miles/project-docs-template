@@ -8,7 +8,6 @@
 [![Versão](https://img.shields.io/badge/version-0.1.2-blue.svg)](./pyproject.toml)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](./pyproject.toml)
 [![Plataforma](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](./RELEASE_GATE.md)
-[![Pytest](https://img.shields.io/badge/pytest-81%20passed%20%7C%20100%25-brightgreen.svg)](./tests)
 [![Contribuição](https://img.shields.io/badge/Contributing-Guidelines-blue.svg)](./CONTRIBUTING.md)
 [![Privacidade: ferramentas locais, sem telemetria](https://img.shields.io/badge/privacy-local%20tools%20%7C%20no%20telemetry-success.svg)](./SECURITY.md)
 [![Segurança](https://img.shields.io/badge/security-Local--First%20%7C%20Deterministic%20Staging-informational.svg)](./SECURITY.md)
@@ -202,15 +201,6 @@ O `project-docs-template` foi criado para ajudar a lidar com o desvio de context
 | **Desenvolvedores independentes e mantenedores de código aberto** | Gerenciar problemas, listas de funcionalidades pendentes e históricos de versões sem uma plataforma SaaS pesada de gerenciamento de projetos. | Ciclos de tarefas em Markdown com pouca sobrecarga (`TODO.md`, `DONE.md`), combinados com a ferramenta de arquivamento com diário (`todo-archive`) e um `CHANGELOG.md` padronizado. | `TODO.md`, `DONE.md`, `_tools/todo-archive`, `CHANGELOG.md` |
 | **Lideranças de arquitetura corporativa e governança de IA** | Falta de registros de decisões auditáveis e transparência de conformidade, além do risco de saída acidental de dados nos fluxos corporativos com agentes. | Registros de decisões de arquitetura (`DECISIONS.md`), invariantes estritas de prioridade local documentadas em `SECURITY.md` e ausência de dependências externas em tempo de execução. | `DECISIONS.md`, `SECURITY.md`, `THIRD_PARTY_LICENSES.md` |
 | **Desenvolvedores de pesquisa e de pipelines científicos** | Pipelines experimentais complexos e com várias etapas podem se desviar ao longo de semanas de execuções de raciocínio autônomo com LLMs. | O perfil FULL escalável inclui manuais operacionais (`WORKFLOWS.md`), terminologia do domínio (`GLOSSARY.md`) e sincronização automatizada de tabelas (`workflows-sync`). | `WORKFLOWS.md`, `GLOSSARY.md`, `_tools/workflows-sync` |
-
-### Consultas de busca de alta intenção
-- `agent-ready project documentation template`
-- `claude code documentation scaffold`
-- `multi-agent session handoff state start todo done`
-- `offline local-first project template python`
-- `zero-egress developer scaffolding stdlib`
-- `deterministic documentation staging and profile upgrades`
-- `llm friendly project memory repository template`
 
 ---
 

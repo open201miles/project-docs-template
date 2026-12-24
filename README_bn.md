@@ -8,7 +8,6 @@
 [![সংস্করণ](https://img.shields.io/badge/version-0.1.2-blue.svg)](./pyproject.toml)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](./pyproject.toml)
 [![প্ল্যাটফর্ম](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](./RELEASE_GATE.md)
-[![Pytest](https://img.shields.io/badge/pytest-81%20passed%20%7C%20100%25-brightgreen.svg)](./tests)
 [![অবদান](https://img.shields.io/badge/Contributing-Guidelines-blue.svg)](./CONTRIBUTING.md)
 [![গোপনীয়তা: স্থানীয় টুল, টেলিমেট্রি নেই](https://img.shields.io/badge/privacy-local%20tools%20%7C%20no%20telemetry-success.svg)](./SECURITY.md)
 [![নিরাপত্তা](https://img.shields.io/badge/security-Local--First%20%7C%20Deterministic%20Staging-informational.svg)](./SECURITY.md)
@@ -202,15 +201,6 @@ sequenceDiagram
 | **স্বাধীন ডেভেলপার ও ওপেন-সোর্স রক্ষণাবেক্ষণকারী** | ভারী প্রকল্প-ব্যবস্থাপনা SaaS ছাড়া সমস্যা, ফিচারের ব্যাকলগ এবং রিলিজের ইতিহাস সামলানো। | কম-ঝামেলার Markdown কাজের চক্র (`TODO.md`, `DONE.md`), জার্নালসহ আর্কাইভ টুল (`todo-archive`) এবং মানক `CHANGELOG.md`। | `TODO.md`, `DONE.md`, `_tools/todo-archive`, `CHANGELOG.md` |
 | **এন্টারপ্রাইজ স্থাপত্য ও AI শাসনের নেতৃত্ব** | নিরীক্ষাযোগ্য সিদ্ধান্তের রেকর্ড ও কমপ্লায়েন্সের স্বচ্ছতার অভাব, পাশাপাশি কর্পোরেট এজেন্ট কর্মপ্রবাহে অনিচ্ছাকৃত তথ্য বাইরে চলে যাওয়ার ঝুঁকি। | স্থাপত্য সিদ্ধান্তের রেকর্ড (`DECISIONS.md`), `SECURITY.md`-তে নথিভুক্ত কঠোর স্থানীয়-প্রথম ইনভেরিয়েন্ট এবং রানটাইমে বাহ্যিক নির্ভরতার অনুপস্থিতি। | `DECISIONS.md`, `SECURITY.md`, `THIRD_PARTY_LICENSES.md` |
 | **গবেষণা ও বৈজ্ঞানিক পাইপলাইন ডেভেলপার** | জটিল বহু-ধাপের পরীক্ষামূলক পাইপলাইন কয়েক সপ্তাহের স্বায়ত্তশাসিত LLM যুক্তি-চালনার সময় বিচ্যুত হতে পারে। | সম্প্রসারণযোগ্য FULL প্রোফাইলে পরিচালন রানবুক (`WORKFLOWS.md`), ক্ষেত্রভিত্তিক পরিভাষা (`GLOSSARY.md`) এবং স্বয়ংক্রিয় টেবিল সিঙ্ক (`workflows-sync`) রয়েছে। | `WORKFLOWS.md`, `GLOSSARY.md`, `_tools/workflows-sync` |
-
-### উচ্চ-উদ্দেশ্য অনুসন্ধান প্রশ্ন
-- `agent-ready project documentation template`
-- `claude code documentation scaffold`
-- `multi-agent session handoff state start todo done`
-- `offline local-first project template python`
-- `zero-egress developer scaffolding stdlib`
-- `deterministic documentation staging and profile upgrades`
-- `llm friendly project memory repository template`
 
 ---
 
