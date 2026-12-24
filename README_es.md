@@ -39,7 +39,7 @@ flujos de trabajo, herramientas ligeras y memoria de proyecto adaptada a los LLM
 1. [Resumen ejecutivo e identidad central](#executive-summary--core-identity)
 2. [Topología visual de la arquitectura y capas desacopladas](#visual-architecture-topology)
 3. [Ciclo de vida multiagente de extremo a extremo y flujo de herramientas](#end-to-end-multi-agent-lifecycle)
-4. [Perfiles de usuario y consultas SEO de alta intención](#target-personas--core-use-cases)
+4. [Perfiles de usuario](#target-personas--core-use-cases)
 5. [Capacidades y límites del proyecto](#comparative-matrix-vs-alternatives)
 6. [Matriz de gobernanza e invariantes de ejecución](#governance--runtime-invariants)
 7. [Cuándo usar esta plantilla](#use-this-template-when)
