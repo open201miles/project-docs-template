@@ -202,15 +202,6 @@ sequenceDiagram
 | **企业架构与 AI 治理负责人** | 缺少可审计的决策记录和合规透明度，企业智能体工作流还存在意外向外传输数据的风险。 | 架构决策记录（`DECISIONS.md`）、`SECURITY.md`中严格的本地优先原则，以及运行时没有外部依赖项。 | `DECISIONS.md`、`SECURITY.md`、`THIRD_PARTY_LICENSES.md` |
 | **研究与科学流程开发者** | 复杂的多阶段实验流程可能在数周的自主 LLM 推理过程中逐渐偏离原计划。 | 可扩展的 FULL 配置包含运行手册（`WORKFLOWS.md`）、领域术语（`GLOSSARY.md`）和自动表格同步（`workflows-sync`）。 | `WORKFLOWS.md`、`GLOSSARY.md`、`_tools/workflows-sync` |
 
-### 高意向发现类搜索词
-- `agent-ready project documentation template`
-- `claude code documentation scaffold`
-- `multi-agent session handoff state start todo done`
-- `offline local-first project template python`
-- `zero-egress developer scaffolding stdlib`
-- `deterministic documentation staging and profile upgrades`
-- `llm friendly project memory repository template`
-
 ---
 
 ## <a id="sec-05"></a><a id="comparative-matrix-vs-alternatives"></a><a id="comparative-architecture"></a>5. 项目能力与限制
