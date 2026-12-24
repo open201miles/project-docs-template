@@ -8,7 +8,6 @@
 [![संस्करण](https://img.shields.io/badge/version-0.1.2-blue.svg)](./pyproject.toml)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](./pyproject.toml)
 [![प्लैटफ़ॉर्म](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](./RELEASE_GATE.md)
-[![Pytest](https://img.shields.io/badge/pytest-81%20passed%20%7C%20100%25-brightgreen.svg)](./tests)
 [![योगदान](https://img.shields.io/badge/Contributing-Guidelines-blue.svg)](./CONTRIBUTING.md)
 [![गोपनीयता: लोकल टूल, टेलीमेट्री नहीं](https://img.shields.io/badge/privacy-local%20tools%20%7C%20no%20telemetry-success.svg)](./SECURITY.md)
 [![सुरक्षा](https://img.shields.io/badge/security-Local--First%20%7C%20Deterministic%20Staging-informational.svg)](./SECURITY.md)
@@ -202,15 +201,6 @@ sequenceDiagram
 | **स्वतंत्र डेवलपर और ओपन-सोर्स रखरखावकर्ता** | भारी परियोजना-प्रबंधन SaaS के बिना मुद्दों, फ़ीचर बैकलॉग और रिलीज़ इतिहास को संभालना। | कम रखरखाव वाले Markdown कार्य चक्र (`TODO.md`, `DONE.md`), जर्नल-सहित संग्रह टूल (`todo-archive`) और मानक `CHANGELOG.md`। | `TODO.md`, `DONE.md`, `_tools/todo-archive`, `CHANGELOG.md` |
 | **एंटरप्राइज़ आर्किटेक्चर और AI गवर्नेंस प्रमुख** | ऑडिट योग्य निर्णय रिकॉर्ड और अनुपालन पारदर्शिता का अभाव, साथ ही कॉर्पोरेट एजेंट वर्कफ़्लो में डेटा अनजाने में बाहर जाने का जोखिम। | आर्किटेक्चर निर्णय रिकॉर्ड (`DECISIONS.md`), `SECURITY.md` में दर्ज सख़्त लोकल-फर्स्ट इनवेरिएंट और रनटाइम पर बाहरी निर्भरताओं का अभाव। | `DECISIONS.md`, `SECURITY.md`, `THIRD_PARTY_LICENSES.md` |
 | **शोध और वैज्ञानिक पाइपलाइन डेवलपर** | जटिल बहु-चरणीय प्रयोग पाइपलाइन कई सप्ताह के स्वायत्त LLM रीजनिंग रन के दौरान भटक सकती हैं। | विस्तार योग्य FULL प्रोफ़ाइल में संचालन रनबुक (`WORKFLOWS.md`), डोमेन शब्दावली (`GLOSSARY.md`) और स्वचालित टेबल सिंक (`workflows-sync`) शामिल हैं। | `WORKFLOWS.md`, `GLOSSARY.md`, `_tools/workflows-sync` |
-
-### उच्च-इरादे वाले खोज प्रश्न
-- `agent-ready project documentation template`
-- `claude code documentation scaffold`
-- `multi-agent session handoff state start todo done`
-- `offline local-first project template python`
-- `zero-egress developer scaffolding stdlib`
-- `deterministic documentation staging and profile upgrades`
-- `llm friendly project memory repository template`
 
 ---
 
