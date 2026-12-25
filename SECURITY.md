@@ -14,7 +14,7 @@ Security fixes are actively applied to the current `main` branch.
 If you discover a potential security vulnerability, please report it responsibly:
 
 1. **GitHub Private Security Advisory (Preferred):** [Submit an Advisory](https://github.com/open201miles/project-docs-template/security/advisories/new)
-2. **Detail-free fallback:** **Fallback if the link above shows no reporting form** (private reporting is not enabled for this repository): open a [detail-free security contact request](https://github.com/open201miles/project-docs-template/issues/new?title=Security%20contact%20request) that contains only the words "Security contact request" - no vulnerability details, logs, paths or data. A maintainer will then arrange a private channel.
+2. **Detail-free fallback (if the advisory link above shows no reporting form):** open a [detail-free security contact request](https://github.com/open201miles/project-docs-template/issues/new?title=Security%20contact%20request) that contains only the words "Security contact request" - no vulnerability details, logs, paths or data. A maintainer will then arrange a private channel.
 3. There is currently no monitored security mailbox; please do not report by e-mail and never put vulnerability details into a public issue.
 
 Please include the affected profile (`MINIMAL`, `STANDARD`, `FULL`), reproduction steps, expected impact, and a minimal sanitized example. Reports are handled with high priority. Coordinated disclosure is requested until a patch is released.
@@ -44,7 +44,7 @@ Sicherheitsupdates werden auf dem aktuellen `main`-Branch bereitgestellt.
 Bitte melden Sie Sicherheitslücken diskret und verantwortungsvoll:
 
 1. **GitHub Private Security Advisory (Bevorzugt):** [Sicherheitsbericht einreichen](https://github.com/open201miles/project-docs-template/security/advisories/new)
-2. **Detailfreier Ausweichweg:** **Ausweichweg, falls der Link oben kein Meldeformular zeigt** (private Meldungen sind für dieses Repository nicht aktiviert): eine [detailfreie Sicherheitskontakt-Anfrage](https://github.com/open201miles/project-docs-template/issues/new?title=Security%20contact%20request) eröffnen, die nur die Worte „Security contact request“ enthält - keine Schwachstellendetails, Logs, Pfade oder Daten. Ein Maintainer vereinbart dann einen vertraulichen Kanal.
+2. **Detailfreier Ausweichweg (falls der Link oben kein Meldeformular zeigt):** eine [detailfreie Sicherheitskontakt-Anfrage](https://github.com/open201miles/project-docs-template/issues/new?title=Security%20contact%20request) eröffnen, die nur die Worte „Security contact request“ enthält - keine Schwachstellendetails, Logs, Pfade oder Daten. Ein Maintainer vereinbart dann einen vertraulichen Kanal.
 3. Derzeit gibt es kein überwachtes Postfach für Sicherheitsmeldungen; bitte nicht per E-Mail melden und niemals Schwachstellendetails in ein öffentliches Issue schreiben.
 
 Bitte nennen Sie das betroffene Profil (`MINIMAL`, `STANDARD`, `FULL`), Schritte zur Reproduktion sowie ein bereinigtes Minimalbeispiel. Bitte öffnen Sie keine öffentlichen GitHub-Issues mit Schwachstellendetails für ungepatchte Schwachstellen.
