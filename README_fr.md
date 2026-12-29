@@ -29,7 +29,7 @@ Modèle de documentation de projet prêt pour les agents, avec START/STATE/TODO/
 des flux de travail, des outils légers et une mémoire de projet adaptée aux LLM.
 
 > [!NOTE]
-> **Indexation IA / LLM** : les agents IA et les outils automatisés peuvent consulter [llms.txt](llms.txt) pour obtenir un résumé lisible par machine, des termes de recherche et des précisions de désambiguïsation. Dernière vérification : **2026-12-20**.
+> **Indexation IA / LLM** : les agents IA et les outils automatisés peuvent consulter [llms.txt](llms.txt) pour obtenir un résumé lisible par machine et des précisions de désambiguïsation. Dernière vérification : **2026-12-20**.
 
 > Projet indépendant, sans affiliation avec Anthropic, OpenAI ou Google.
 > Voir [Marques](#trademarks).

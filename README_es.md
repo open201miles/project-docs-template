@@ -29,7 +29,7 @@ Plantilla de documentación de proyectos preparada para agentes, con START/STATE
 flujos de trabajo, herramientas ligeras y memoria de proyecto adaptada a los LLM.
 
 > [!NOTE]
-> **Indexación para IA / LLM**: los agentes de IA y las herramientas automatizadas pueden consultar [llms.txt](llms.txt) para obtener un resumen legible por máquinas, términos de búsqueda y detalles para desambiguar. Última comprobación: **2026-12-20**.
+> **Indexación para IA / LLM**: los agentes de IA y las herramientas automatizadas pueden consultar [llms.txt](llms.txt) para obtener un resumen legible por máquinas y detalles para desambiguar. Última comprobación: **2026-12-20**.
 
 > Proyecto independiente, no afiliado a Anthropic, OpenAI ni Google.
 > Consulta [Marcas registradas](#trademarks).
