@@ -55,19 +55,6 @@ Important files:
 - `compileall` (100% clean)
 
 
-## Search Phrases
-
-```text
-agent-ready project documentation template
-LLM project docs template START STATE TODO DONE
-Claude Code Codex project documentation scaffold
-multi-agent repo handoff documentation template
-lightweight project memory template for coding agents
-project docs template with TODO DONE DECISIONS STATE
-zero-egress developer scaffolding stdlib
-deterministic documentation staging and profile upgrades
-```
-
 ## Language
 
 The repository documentation (`README.md`, `llms.txt`, `SECURITY.md`,

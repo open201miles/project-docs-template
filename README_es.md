@@ -8,7 +8,6 @@
 [![Version](https://img.shields.io/badge/version-0.1.2-blue.svg)](./pyproject.toml)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](./pyproject.toml)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](./RELEASE_GATE.md)
-[![Pytest](https://img.shields.io/badge/pytest-81%20passed%20%7C%20100%25-brightgreen.svg)](./tests)
 [![Contributing](https://img.shields.io/badge/Contributing-Guidelines-blue.svg)](./CONTRIBUTING.md)
 [![Privacidad: herramientas locales, sin telemetría](https://img.shields.io/badge/privacy-local%20tools%20%7C%20no%20telemetry-success.svg)](./SECURITY.md)
 [![Security](https://img.shields.io/badge/security-Local--First%20%7C%20Deterministic%20Staging-informational.svg)](./SECURITY.md)
@@ -30,7 +29,7 @@ Plantilla de documentación de proyectos preparada para agentes, con START/STATE
 flujos de trabajo, herramientas ligeras y memoria de proyecto adaptada a los LLM.
 
 > [!NOTE]
-> **Indexación para IA / LLM**: los agentes de IA y las herramientas automatizadas pueden consultar [llms.txt](llms.txt) para obtener un resumen legible por máquinas, términos de búsqueda y detalles para desambiguar. Última comprobación: **2026-12-20**.
+> **Indexación para IA / LLM**: los agentes de IA y las herramientas automatizadas pueden consultar [llms.txt](llms.txt) para obtener un resumen legible por máquinas y detalles para desambiguar. Última comprobación: **2026-12-20**.
 
 > Proyecto independiente, no afiliado a Anthropic, OpenAI ni Google.
 > Consulta [Marcas registradas](#trademarks).
@@ -40,7 +39,7 @@ flujos de trabajo, herramientas ligeras y memoria de proyecto adaptada a los LLM
 1. [Resumen ejecutivo e identidad central](#executive-summary--core-identity)
 2. [Topología visual de la arquitectura y capas desacopladas](#visual-architecture-topology)
 3. [Ciclo de vida multiagente de extremo a extremo y flujo de herramientas](#end-to-end-multi-agent-lifecycle)
-4. [Perfiles de usuario y consultas SEO de alta intención](#target-personas--core-use-cases)
+4. [Perfiles de usuario](#target-personas--core-use-cases)
 5. [Capacidades y límites del proyecto](#comparative-matrix-vs-alternatives)
 6. [Matriz de gobernanza e invariantes de ejecución](#governance--runtime-invariants)
 7. [Cuándo usar esta plantilla](#use-this-template-when)
@@ -202,15 +201,6 @@ sequenceDiagram
 | **Desarrolladores individuales y mantenedores de código abierto** | Gestionar tareas, trabajo pendiente e historial de versiones sin depender de una plataforma de gestión de proyectos. | Listas de tareas Markdown (`TODO.md`, `DONE.md`) con la herramienta de archivo con diario `todo-archive` y el `CHANGELOG.md` habitual. | `TODO.md`, `DONE.md`, `_tools/todo-archive`, `CHANGELOG.md` |
 | **Responsables de arquitectura y gobernanza de IA** | Necesidad de mantener un registro de decisiones y reducir el riesgo de salida accidental de datos en flujos de trabajo con agentes. | `DECISIONS.md` registra decisiones; `SECURITY.md` documenta el funcionamiento local de la generación de plantillas y las herramientas de mantenimiento enumeradas. | `DECISIONS.md`, `SECURITY.md`, `THIRD_PARTY_LICENSES.md` |
 | **Desarrolladores de investigación y de flujos científicos** | Los complejos flujos de experimentación en varias etapas pierden coherencia durante semanas de ciclos de razonamiento autónomo con LLM. | Perfil FULL ampliable, con guías operativas (`WORKFLOWS.md`), terminología del dominio (`GLOSSARY.md`) y sincronización automatizada de tablas (`workflows-sync`). | `WORKFLOWS.md`, `GLOSSARY.md`, `_tools/workflows-sync` |
-
-### Consultas de búsqueda con alta intención
-- `agent-ready project documentation template`
-- `claude code documentation scaffold`
-- `multi-agent session handoff state start todo done`
-- `offline local-first project template python`
-- `zero-egress developer scaffolding stdlib`
-- `deterministic documentation staging and profile upgrades`
-- `llm friendly project memory repository template`
 
 ---
 

@@ -8,7 +8,6 @@
 [![版本](https://img.shields.io/badge/version-0.1.2-blue.svg)](./pyproject.toml)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](./pyproject.toml)
 [![平台](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](./RELEASE_GATE.md)
-[![Pytest](https://img.shields.io/badge/pytest-81%20passed%20%7C%20100%25-brightgreen.svg)](./tests)
 [![贡献指南](https://img.shields.io/badge/Contributing-Guidelines-blue.svg)](./CONTRIBUTING.md)
 [![隐私：本地工具，无遥测](https://img.shields.io/badge/privacy-local%20tools%20%7C%20no%20telemetry-success.svg)](./SECURITY.md)
 [![安全](https://img.shields.io/badge/security-Local--First%20%7C%20Deterministic%20Staging-informational.svg)](./SECURITY.md)
@@ -30,7 +29,7 @@
 以及工作流、轻量工具和适合 LLM 使用的项目记忆。
 
 > [!NOTE]
-> **AI / LLM 索引**：AI 智能体和自动化工具可以查看 [llms.txt](llms.txt)，获取机器可读的摘要、搜索词和消歧说明。最后检查日期：**2026-12-20**。
+> **AI / LLM 索引**：AI 智能体和自动化工具可以查看 [llms.txt](llms.txt)，获取机器可读的摘要和消歧说明。最后检查日期：**2026-12-20**。
 
 > 本项目独立维护，与 Anthropic、OpenAI 或 Google 无关联。
 > 参阅[商标](#trademarks)。
@@ -202,15 +201,6 @@ sequenceDiagram
 | **独立开发者与开源维护者** | 不依赖沉重的项目管理 SaaS 平台，仍需处理问题、功能待办和发布历史。 | 简洁的 Markdown 任务循环（`TODO.md`、`DONE.md`）搭配带日志的归档工具（`todo-archive`）和标准的`CHANGELOG.md`。 | `TODO.md`、`DONE.md`、`_tools/todo-archive`、`CHANGELOG.md` |
 | **企业架构与 AI 治理负责人** | 缺少可审计的决策记录和合规透明度，企业智能体工作流还存在意外向外传输数据的风险。 | 架构决策记录（`DECISIONS.md`）、`SECURITY.md`中严格的本地优先原则，以及运行时没有外部依赖项。 | `DECISIONS.md`、`SECURITY.md`、`THIRD_PARTY_LICENSES.md` |
 | **研究与科学流程开发者** | 复杂的多阶段实验流程可能在数周的自主 LLM 推理过程中逐渐偏离原计划。 | 可扩展的 FULL 配置包含运行手册（`WORKFLOWS.md`）、领域术语（`GLOSSARY.md`）和自动表格同步（`workflows-sync`）。 | `WORKFLOWS.md`、`GLOSSARY.md`、`_tools/workflows-sync` |
-
-### 高意向发现类搜索词
-- `agent-ready project documentation template`
-- `claude code documentation scaffold`
-- `multi-agent session handoff state start todo done`
-- `offline local-first project template python`
-- `zero-egress developer scaffolding stdlib`
-- `deterministic documentation staging and profile upgrades`
-- `llm friendly project memory repository template`
 
 ---
 
