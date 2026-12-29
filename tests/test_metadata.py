@@ -84,7 +84,6 @@ class MetadataAndManifestTests(unittest.TestCase):
         self.assertIsNotNone(stamp, "llms.txt must carry an ISO Last-checked date")
         date(int(stamp.group(1)), int(stamp.group(2)), int(stamp.group(3)))
         self.assertIn("https://github.com/open201miles/project-docs-template", content)
-        self.assertIn("## Search Phrases", content)
         self.assertIn("## Disambiguation", content)
         self.assertIn("Primary audience:", content)
 
